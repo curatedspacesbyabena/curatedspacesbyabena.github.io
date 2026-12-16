@@ -2,11 +2,13 @@
 layout: about
 title: About
 seo_title: About Abena
-description: Meet Abena, the person behind Curated Spaces, and the warm minimalist, timeless classic style that guides the journal.
+description: >-
+  Meet Abena, the person behind Curated Spaces, and the warm minimalist,
+  timeless classic style that guides the journal.
 permalink: /about/
 heading: Hello, I'm Abena.
 photo: ""
-photo_alt: Portrait of Abena
+photo_alt: A portrait of Abena
 ---
 Interior design is my passion. I'm fascinated by how a room can change the way a day feels: where the light lands, what your hand touches first, what you choose to leave out.
 
