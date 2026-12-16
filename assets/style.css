@@ -58,3 +58,7 @@ footer{background:var(--deep);color:#F0EAE0;margin-top:clamp(72px,10vw,150px)}.f
 @media(max-width:860px){.wall{grid-template-columns:1fr;min-height:0}.hung{order:-1;min-height:0;aspect-ratio:1/1;padding:18px}.hung img{inset:18px;width:calc(100% - 36px);height:calc(100% - 36px)}.lead,.intro,.about,.contact,.foot{grid-template-columns:1fr}.intro{padding-right:0}.intro>div{padding:0 var(--gut)}.intro figure img{height:auto;aspect-ratio:4/5}.about>.pic{position:static}.three,.grid,.hang{grid-template-columns:1fr 1fr}.hang{align-items:start}.hang .card:first-child{grid-column:1/-1}.wall-credit{text-align:left}}
 @media(max-width:560px){.top{padding-top:18px;padding-bottom:16px}.top nav{width:100%;justify-content:space-between}.three,.grid{grid-template-columns:1fr}.hang{grid-template-columns:1fr}.panel{padding:34px 28px}.gallery{columns:1}.pair{gap:14px}.frame{padding:24px}.palette li{font-size:.78rem;min-width:0;padding-right:4px}.palette span{margin-right:-4px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@view-transition{navigation:none}}
+
+/* Clay triangle border, inspired by woven patterns: under the home page photo and above the footer */
+.weave,footer::before{content:"";display:block;height:32px;background:var(--chalk) url(pattern.svg) center/24px 32px repeat-x}
+.weave{margin-top:clamp(28px,4vw,56px)}

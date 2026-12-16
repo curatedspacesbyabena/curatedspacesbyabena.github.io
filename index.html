@@ -5,6 +5,7 @@ layout: default
 <section class="wall"><div class="panel words"><h1>{{ h.hero_title }}</h1><p>{{ h.hero_text }}</p><a class="button" href="{{ '/journal/' | relative_url }}">Read the journal</a></div>
 <div class="panel hung">{% include img.html src=h.hero_image alt=h.hero_image_alt eager=true sizes="(max-width:860px) 100vw, 60vw" %}</div></section>
 <p class="wall-credit">{% include credit.html src=h.hero_image %}</p>
+<div class="weave" aria-hidden="true"></div>
 <section class="wrap"><div class="sec-head"><h2>From the journal</h2><a href="{{ '/journal/' | relative_url }}">All journal entries</a></div>
 <div class="lead">{% assign f = site.posts.first %}
 <a class="lead-main" href="{{ f.url | relative_url }}"><div class="pic">{% include img.html src=f.image alt=f.image_alt sizes="(max-width:860px) 92vw, 55vw" %}</div><h3>{{ f.title }}</h3><p>{{ f.summary }}</p></a>
