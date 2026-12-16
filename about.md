@@ -1,14 +1,14 @@
 ---
 layout: about
 title: About
-seo_title: About Abena
+seo_title: About Abena Akuffo
 description: >-
-  Meet Abena, the person behind Curated Spaces, and the warm minimalist,
+  Meet Abena Akuffo, the person behind Curated Spaces, and the warm minimalist,
   timeless classic style that guides the journal.
 permalink: /about/
-heading: Hello, I'm Abena.
+heading: Hello, I'm Abena Akuffo.
 photo: ""
-photo_alt: A portrait of Abena
+photo_alt: A portrait of Abena Akuffo
 ---
 Interior design is my passion. I'm fascinated by how a room can change the way a day feels: where the light lands, what your hand touches first, what you choose to leave out.
 
