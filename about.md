@@ -7,7 +7,7 @@ description: >-
   timeless classic style that guides the journal.
 permalink: /about/
 heading: Hello, I'm Abena Akuffo.
-photo: ""
+photo: /images/abena-akuffo-portrait.jpg
 photo_alt: A portrait of Abena Akuffo
 ---
 Interior design is my passion. I'm fascinated by how a room can change the way a day feels: where the light lands, what your hand touches first, what you choose to leave out.
