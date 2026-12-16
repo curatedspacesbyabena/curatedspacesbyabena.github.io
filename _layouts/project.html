@@ -7,7 +7,7 @@ layout: default
 {% if page.type == 'Room transformation' %}<div class="wrap pair">
 <figure><div class="pic{% unless page.before and page.before != '' %} frame{% endunless %}">{% if page.before and page.before != '' %}{% include img.html src=page.before alt="The room before" %}{% else %}<span>Before photo to come</span>{% endif %}</div><figcaption>Before</figcaption></figure>
 <figure><div class="pic{% unless page.image and page.image != '' %} frame{% endunless %}">{% if page.image and page.image != '' %}{% include img.html src=page.image alt=page.image_alt %}{% else %}<span>After photo to come</span>{% endif %}</div><figcaption>After</figcaption></figure></div>
-{% elsif page.image and page.image != '' %}<figure class="post-image">{% include img.html src=page.image alt=page.image_alt eager=true sizes="(max-width:900px) 100vw, 1100px" %}<figcaption>{% include credit.html src=page.image %}</figcaption></figure>
+{% elsif page.image and page.image != '' %}<figure class="post-image{% if page.tall %} tall{% endif %}">{% include img.html src=page.image alt=page.image_alt eager=true sizes="(max-width:900px) 100vw, 1100px" %}<figcaption>{% include credit.html src=page.image %}</figcaption></figure>
 {% else %}<div class="post-image"><div class="pic frame"><span>This frame is waiting for its first photo</span></div></div>{% endif %}
 {% include palette.html colors=page.palette %}
 {% capture u %}src="{{ '/images/' | relative_url }}{% endcapture %}<div class="prose">{{ content | replace: 'src="/images/', u }}</div>

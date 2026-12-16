@@ -62,3 +62,7 @@ footer{background:var(--deep);color:#F0EAE0;margin-top:clamp(72px,10vw,150px)}.f
 /* Clay triangle border, inspired by woven patterns: under the home page photo and above the footer */
 .weave,footer::before{content:"";display:block;height:32px;background:var(--chalk) url(pattern.svg) center/24px 32px repeat-x}
 .weave{margin-top:clamp(28px,4vw,56px)}
+.post-image.tall{max-width:calc(760px + 2*var(--gut))}.post-image.tall img{width:100%;max-height:none}
+
+/* Small note about photo editing, under a project */
+.photo-note { font-size: 0.8125rem; line-height: 1.5; color: #766859; }

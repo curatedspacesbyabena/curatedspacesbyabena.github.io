@@ -50,6 +50,7 @@ content:
       - { name: summary, label: Short summary, type: text, required: true, options: { maxlength: 170 } }
       - { name: image, label: Main photo (the after photo for a transformation), type: image }
       - { name: image_alt, label: Describe the photo in a few words, type: string }
+      - { name: tall, label: Main photo is tall (show all of it), type: boolean, default: false }
       - { name: before, label: Before photo (transformations only), type: image }
       - { name: gallery, label: More photos, type: image, options: { multiple: true } }
       - name: palette
