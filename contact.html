@@ -1,0 +1,13 @@
+---
+layout: default
+title: Contact
+description: Get in touch with Abena about collaborations, design questions or simply to connect.
+permalink: /contact/
+---
+{%- assign set = site.data.settings -%}
+<div class="contact"><div><h1>Let's talk about spaces.</h1><p>Write to me about a collaboration, a design question, or just to introduce yourself. I love meeting people who care about how a room feels.</p>{% include social.html %}</div>
+<div class="panel">{% if set.form_link and set.form_link != "" %}
+<form action="{{ set.form_link }}" method="post"><label>Your name<input name="name" autocomplete="name" required></label><label>Your email<input name="email" type="email" autocomplete="email" required></label>
+<label>What is this about?<select name="topic"><option>A collaboration</option><option>A design question</option><option>Saying hello</option></select></label><label>Message<textarea name="message" rows="6" required></textarea></label><button class="button">Send message</button></form>
+{% elsif set.email and set.email != "" %}<h2>Email me</h2><p>{{ set.email }}</p><a class="button" href="mailto:{{ set.email }}">Write an email</a>
+{% else %}<h2>Opening soon</h2><p>My contact details are on their way. Until then, the journal is the best place to find me.</p><a class="button" href="{{ '/journal/' | relative_url }}">Read the journal</a>{% endif %}</div></div>

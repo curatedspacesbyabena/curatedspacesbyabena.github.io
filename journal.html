@@ -1,0 +1,10 @@
+---
+layout: default
+title: The Design Journal
+description: Interior design tips, styling advice, color palettes and affordable decorating ideas for warm, timeless spaces.
+permalink: /journal/
+---
+<header class="page-head"><h1>The Design Journal</h1><p>Styling advice, color palettes, affordable ideas and notes on what I'm learning.</p></header>
+<section class="wrap">{% assign cats = site.posts | map: 'category' | uniq %}
+<div class="filters" role="group" aria-label="Filter journal entries"><button aria-pressed="true" data-f="">Everything</button>{% for c in cats %}<button aria-pressed="false" data-f="{{ c | slugify }}">{{ c }}</button>{% endfor %}</div>
+<div class="grid">{% for p in site.posts %}{% include post-card.html p=p %}{% endfor %}</div></section>

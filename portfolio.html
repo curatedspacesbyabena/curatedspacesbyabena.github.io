@@ -1,0 +1,10 @@
+---
+layout: default
+title: Portfolio
+description: Interior design projects, mood boards, room transformations and inspiration from Curated Spaces by Abena.
+permalink: /portfolio/
+---
+<header class="page-head"><h1>Portfolio</h1><p>Projects, mood boards, transformations and the rooms that inspire me. Every piece says whether it is my own work or inspiration.</p></header>
+<section class="wrap">{% assign ps = site.projects | sort: 'order' %}{% assign types = ps | map: 'type' | uniq %}
+<div class="filters" role="group" aria-label="Filter portfolio"><button aria-pressed="true" data-f="">Everything</button>{% for c in types %}<button aria-pressed="false" data-f="{{ c | slugify }}">{{ c }}</button>{% endfor %}</div>
+<div class="grid">{% for p in ps %}{% include project-card.html p=p %}{% endfor %}</div></section>

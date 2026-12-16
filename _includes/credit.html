@@ -1,0 +1,2 @@
+{%- assign k = include.src | split: '?' | first | split: '/' | last -%}{%- assign c = site.data.photo_credits[k] -%}
+{%- if c -%}<span class="credit">Inspiration photo by <a href="https://unsplash.com/photos/{{ c.id }}">{{ c.name }}</a> on Unsplash</span>{%- endif -%}

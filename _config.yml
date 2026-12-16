@@ -1,0 +1,19 @@
+# Technical settings. You should not need to edit this file.
+# Your name, email, social links and homepage words are in the _data folder.
+title: Curated Spaces by Abena
+timezone: America/Chicago
+future: true
+markdown: kramdown
+permalink: /journal/:title/
+collections:
+  projects:
+    output: true
+    permalink: /portfolio/:name/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+plugins:
+  - jekyll-sitemap
+exclude: [START-HERE.md, README.md]

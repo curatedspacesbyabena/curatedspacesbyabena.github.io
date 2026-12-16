@@ -1,0 +1,4 @@
+{%- assign p = include.p -%}
+<a class="card" href="{{ p.url | relative_url }}" data-group="{{ p.type | slugify }}">
+<div class="pic{% unless p.image and p.image != '' %} frame{% endunless %}">{% if p.image and p.image != '' %}{% include img.html src=p.image alt=p.image_alt sizes="(max-width:700px) 92vw, 45vw" %}{% else %}<span>This frame is waiting for its first photo</span>{% endif %}</div>
+<h3>{{ p.title }}</h3><p>{{ p.type }}{% if p.type != 'Inspiration' or p.own_work %}<i>{% include status.html p=p %}</i>{% endif %}</p></a>

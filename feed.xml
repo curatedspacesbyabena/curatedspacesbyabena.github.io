@@ -1,0 +1,6 @@
+---
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>{{ site.data.settings.brand }} {{ site.data.settings.byline }}</title><id>{{ '/' | absolute_url }}</id><link href="{{ '/' | absolute_url }}"/><link rel="self" href="{{ '/feed.xml' | absolute_url }}"/><updated>{{ site.time | date_to_xmlschema }}</updated><author><name>{{ site.data.settings.full_name | xml_escape }}</name></author>
+{% for p in site.posts limit: 20 %}<entry><title>{{ p.title | xml_escape }}</title><id>{{ p.url | absolute_url }}</id><link href="{{ p.url | absolute_url }}"/><updated>{{ p.date | date_to_xmlschema }}</updated><summary>{{ p.summary | xml_escape }}</summary></entry>
+{% endfor %}</feed>

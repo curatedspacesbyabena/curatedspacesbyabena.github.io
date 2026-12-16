@@ -1,0 +1,5 @@
+{%- assign s = include.src -%}
+{%- if s contains 'images.unsplash.com' -%}{%- assign b = s | split: '?' | first | append: '?auto=format&amp;fit=crop&amp;q=75&amp;w=' -%}
+<img src="{{ b }}1200" srcset="{{ b }}480 480w, {{ b }}800 800w, {{ b }}1200 1200w, {{ b }}1800 1800w" sizes="{{ include.sizes | default: '100vw' }}" alt="{{ include.alt | escape }}"{% if include.eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
+{%- elsif s contains '://' -%}<img src="{{ s }}" alt="{{ include.alt | escape }}"{% unless include.eager %} loading="lazy"{% endunless %}>
+{%- else -%}<img src="{{ s | relative_url }}" alt="{{ include.alt | escape }}"{% unless include.eager %} loading="lazy"{% endunless %}>{%- endif -%}

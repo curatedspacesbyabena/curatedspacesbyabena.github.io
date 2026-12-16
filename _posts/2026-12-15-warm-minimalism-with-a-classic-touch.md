@@ -1,0 +1,24 @@
+---
+title: Warm minimalism, with a classic touch
+category: Learning notes
+summary: What the style means to me, and how classic details keep a simple room from feeling bare.
+image: https://images.unsplash.com/photo-1589271243958-d61e12b61b97
+image_alt: A dark vase with dried stems on a wooden ledge above a cream bedspread
+---
+Minimalism is often described by what it removes. Warm minimalism is more interested in what stays: the wood, the linen, the light, the one lamp you reach for every evening.
+
+## Where the classic part comes in
+
+Classic details such as paneling, molding, marble and turned wood bring proportion and depth. In a busy room they can feel formal. In a quiet one, they have space to be noticed.
+
+> Let the room be simple, and let one detail be beautiful.
+
+## Three pairings to try
+
+- Paneled walls with a plain, low sofa
+- A marble plinth or side table with a handmade ceramic
+- A traditional gilt mirror above a simple wooden console
+
+## The question I come back to
+
+Before adding anything, ask what the room would lose without it. If the answer is nothing, leave the space empty for a while.

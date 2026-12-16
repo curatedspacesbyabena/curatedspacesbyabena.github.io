@@ -1,0 +1,5 @@
+---
+layout: default
+---
+<div class="about"><div class="pic{% unless page.photo and page.photo != '' %} frame{% endunless %}">{% if page.photo and page.photo != '' %}{% include img.html src=page.photo alt=page.photo_alt eager=true %}{% else %}<span>Portrait to come</span>{% endif %}</div>
+<div class="prose"><h1>{{ page.heading }}</h1>{{ content }}<p><a class="button" href="{{ '/contact/' | relative_url }}">Say hello</a></p></div></div>

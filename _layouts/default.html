@@ -1,0 +1,46 @@
+{%- assign set = site.data.settings -%}{%- capture brand -%}{{ set.brand }} {{ set.byline }}{%- endcapture -%}
+{%- assign d = page.description | default: page.summary | default: set.description -%}
+{%- assign oi = page.image -%}{%- if oi == nil or oi == '' -%}{%- assign oi = set.share_image -%}{%- endif -%}
+{%- if oi contains 'images.unsplash.com' -%}{%- assign oi = oi | split: '?' | first | append: '?auto=format&fit=crop&w=1200&h=630&q=75' -%}{%- elsif oi contains '://' -%}{%- else -%}{%- assign oi = oi | absolute_url -%}{%- endif -%}
+{%- capture t -%}{% if page.url == '/' %}{{ brand }} | Interior design journal{% else %}{{ page.seo_title | default: page.title }} | {{ brand }}{% endif %}{%- endcapture -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t | escape }}</title>
+<meta name="description" content="{{ d | strip_html | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:site_name" content="{{ brand }}"><meta property="og:title" content="{{ page.title | default: brand | escape }}">
+<meta property="og:description" content="{{ d | strip_html | escape }}"><meta property="og:image" content="{{ oi | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}"><meta property="og:type" content="{% if page.collection == 'posts' %}article{% else %}website{% endif %}">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#E3DCD0">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+<link rel="alternate" type="application/atom+xml" title="{{ brand }}" href="{{ '/feed.xml' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Hanken+Grotesk:ital,wght@0,300..600;1,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<script type="application/ld+json">
+{%- if page.collection == 'posts' -%}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ d | strip_html | jsonify }},"image":{{ oi | jsonify }},"datePublished":{{ page.date | date_to_xmlschema | jsonify }},"author":{"@type":"Person","name":{{ set.full_name | jsonify }}},"url":{{ page.url | absolute_url | jsonify }}}
+{%- else -%}
+{"@context":"https://schema.org","@type":"WebSite","name":{{ brand | jsonify }},"description":{{ set.description | jsonify }},"url":{{ '/' | absolute_url | jsonify }}}
+{%- endif -%}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="mark" href="{{ '/' | relative_url }}">{{ set.brand }} <span>{{ set.byline }}</span></a>
+<nav aria-label="Main">
+{%- assign links = 'Journal|/journal/,Portfolio|/portfolio/,About|/about/,Contact|/contact/' | split: ',' -%}
+{%- for l in links -%}{%- assign x = l | split: '|' -%}<a href="{{ x[1] | relative_url }}"{% if page.url contains x[1] %} aria-current="{% if page.url == x[1] %}page{% else %}true{% endif %}"{% endif %}>{{ x[0] }}</a>{%- endfor -%}
+</nav></header>
+<main id="main">{{ content }}</main>
+<footer><div class="foot">
+<p class="foot-line">{{ set.brand }}<br>{{ set.byline }}</p>
+<p>Starter photos are shared as inspiration and credited to their photographers. Anything I designed myself is marked as my own work.</p>
+{% include social.html %}
+<small>&copy; {{ site.time | date: '%Y' }} {{ brand }}</small>
+</div></footer>
+<script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+</body></html>

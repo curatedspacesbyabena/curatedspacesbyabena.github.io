@@ -1,0 +1,1 @@
+{%- if include.p.own_work and include.p.image contains 'unsplash.com' -%}Inspiration{%- elsif include.p.own_work -%}Designed by {{ site.data.settings.full_name }}{%- elsif include.p.image and include.p.image != "" -%}Inspiration{%- else -%}Coming soon{%- endif -%}

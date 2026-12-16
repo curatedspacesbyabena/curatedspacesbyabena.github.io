@@ -1,0 +1,98 @@
+media:
+  input: images
+  output: /images
+  rename: safe
+  categories: [image]
+settings:
+  content:
+    merge: true
+content:
+  - name: posts
+    label: Journal posts
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view: { fields: [title, category, date], primary: title, sort: [title], default: { sort: title } }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options: { values: [Styling tips, Color palettes, On a budget, Design trends, Learning notes, My journey] }
+      - { name: summary, label: Short summary (also shown in Google), type: text, required: true, options: { maxlength: 170 } }
+      - { name: image, label: Main photo, type: image, required: true }
+      - { name: image_alt, label: Describe the photo in a few words, type: string, required: true }
+      - name: palette
+        label: Color palette (optional)
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Color name, type: string }
+          - { name: hex, label: "Color code, such as #E3DCD0", type: string }
+      - { name: body, label: Your post, type: rich-text }
+  - name: projects
+    label: Portfolio
+    type: collection
+    path: _projects
+    filename: '{primary}.md'
+    view: { fields: [title, type, own_work], primary: title, sort: [title], default: { sort: title } }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - name: type
+        label: Kind of project
+        type: select
+        required: true
+        options: { values: [Design project, Mood board, Room transformation, Inspiration] }
+      - { name: own_work, label: I designed this myself, type: boolean, default: false }
+      - { name: featured, label: Show on the homepage, type: boolean, default: false }
+      - { name: order, label: "Position (1 comes first)", type: number, default: 1 }
+      - { name: summary, label: Short summary, type: text, required: true, options: { maxlength: 170 } }
+      - { name: image, label: Main photo (the after photo for a transformation), type: image }
+      - { name: image_alt, label: Describe the photo in a few words, type: string }
+      - { name: before, label: Before photo (transformations only), type: image }
+      - { name: gallery, label: More photos, type: image, options: { multiple: true } }
+      - name: palette
+        label: Color palette (optional)
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Color name, type: string }
+          - { name: hex, label: "Color code, such as #E3DCD0", type: string }
+      - { name: body, label: The story, type: rich-text }
+  - name: home
+    label: Homepage words and photos
+    type: file
+    path: _data/home.yml
+    fields:
+      - { name: hero_title, label: Headline, type: string }
+      - { name: hero_text, label: Introduction, type: text }
+      - { name: hero_image, label: Large featured photo, type: image }
+      - { name: hero_image_alt, label: Describe the featured photo, type: string }
+      - { name: intro_title, label: About section headline, type: string }
+      - { name: intro_text, label: About section words, type: text }
+      - { name: intro_image, label: About section photo, type: image }
+      - { name: intro_image_alt, label: Describe the about section photo, type: string }
+  - name: about
+    label: About page
+    type: file
+    path: about.md
+    fields:
+      - { name: heading, label: Headline, type: string }
+      - { name: photo, label: Your portrait, type: image }
+      - { name: photo_alt, label: Describe the portrait, type: string }
+      - { name: body, label: Your story, type: rich-text }
+  - name: settings
+    label: Name, email and social links
+    type: file
+    path: _data/settings.yml
+    fields:
+      - { name: brand, label: Brand name, type: string }
+      - { name: byline, label: Byline, type: string }
+      - { name: full_name, label: Your full name, type: string }
+      - { name: description, label: Site description for Google, type: text }
+      - { name: email, label: Public email (leave empty to hide), type: string }
+      - { name: form_link, label: Contact form link from Formspree (optional), type: string }
+      - { name: instagram, label: "Instagram link, such as https://instagram.com/yourname", type: string }
+      - { name: tiktok, label: "TikTok link, such as https://tiktok.com/@yourname", type: string }
+      - { name: share_image, label: Photo shown when someone shares the site, type: image }

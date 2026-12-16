@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="post">
+<header class="post-head"><p class="meta"><a href="{{ '/journal/' | relative_url }}">Journal</a><span>{{ page.category }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+<h1>{{ page.title }}</h1><p class="lede">{{ page.summary }}</p></header>
+{% if page.image and page.image != '' %}<figure class="post-image">{% include img.html src=page.image alt=page.image_alt eager=true sizes="(max-width:900px) 100vw, 1100px" %}<figcaption>{% include credit.html src=page.image %}</figcaption></figure>{% endif %}
+{% include palette.html colors=page.palette %}
+{% capture u %}src="{{ '/images/' | relative_url }}{% endcapture %}<div class="prose">{{ content | replace: 'src="/images/', u }}</div>
+</article>
+{% assign more = site.posts | where_exp: 'p', 'p.url != page.url' %}{% if more.size > 0 %}
+<section class="wrap more"><h2>Keep reading</h2><div class="three">{% for p in more limit: 3 %}{% include post-card.html p=p %}{% endfor %}</div></section>{% endif %}

@@ -1,0 +1,3 @@
+{%- if include.colors and include.colors.size > 0 -%}
+<ul class="palette">{% for c in include.colors %}<li><span style="background:{{ c.hex }}"></span><b>{{ c.name }}</b>{{ c.hex }}</li>{% endfor %}</ul>
+{%- endif -%}

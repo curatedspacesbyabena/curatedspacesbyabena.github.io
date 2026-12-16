@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="project">
+<header class="post-head"><p class="meta"><a href="{{ '/portfolio/' | relative_url }}">Portfolio</a><span>{{ page.type }}</span>{% if page.type != 'Inspiration' or page.own_work %}<span>{% include status.html p=page %}</span>{% endif %}</p>
+<h1>{{ page.title }}</h1><p class="lede">{{ page.summary }}</p></header>
+{% if page.type == 'Room transformation' %}<div class="wrap pair">
+<figure><div class="pic{% unless page.before and page.before != '' %} frame{% endunless %}">{% if page.before and page.before != '' %}{% include img.html src=page.before alt="The room before" %}{% else %}<span>Before photo to come</span>{% endif %}</div><figcaption>Before</figcaption></figure>
+<figure><div class="pic{% unless page.image and page.image != '' %} frame{% endunless %}">{% if page.image and page.image != '' %}{% include img.html src=page.image alt=page.image_alt %}{% else %}<span>After photo to come</span>{% endif %}</div><figcaption>After</figcaption></figure></div>
+{% elsif page.image and page.image != '' %}<figure class="post-image">{% include img.html src=page.image alt=page.image_alt eager=true sizes="(max-width:900px) 100vw, 1100px" %}<figcaption>{% include credit.html src=page.image %}</figcaption></figure>
+{% else %}<div class="post-image"><div class="pic frame"><span>This frame is waiting for its first photo</span></div></div>{% endif %}
+{% include palette.html colors=page.palette %}
+{% capture u %}src="{{ '/images/' | relative_url }}{% endcapture %}<div class="prose">{{ content | replace: 'src="/images/', u }}</div>
+{% if page.gallery and page.gallery.size > 0 %}<div class="wrap gallery">{% for g in page.gallery %}<figure>{% assign galt = page.title | append: ', detail photo' %}{% include img.html src=g alt=galt sizes="(max-width:700px) 92vw, 45vw" %}<figcaption>{% include credit.html src=g %}</figcaption></figure>{% endfor %}</div>{% endif %}
+</article>
