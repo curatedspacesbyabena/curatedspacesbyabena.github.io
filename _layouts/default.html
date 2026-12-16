@@ -37,7 +37,7 @@
 </nav></header>
 <main id="main">{{ content }}</main>
 <footer><div class="foot">
-<p class="foot-line">{{ set.brand }}<br>{{ set.byline }}</p>
+<img class="foot-logo" src="{{ '/assets/logo-light.svg' | relative_url }}" alt="{{ brand }}" width="413" height="197">
 <p>Starter photos are shared as inspiration and credited to their photographers. Anything I designed myself is marked as my own work.</p>
 {% include social.html %}
 <small>&copy; {{ site.time | date: '%Y' }} {{ brand }}</small>
