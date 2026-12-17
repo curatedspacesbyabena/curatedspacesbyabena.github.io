@@ -32,5 +32,15 @@ Wide corduroy, a chunky knit throw, a full row of pillows, woven pendant lights 
 
 Sheer curtains hang high and wide, so the window feels taller and the daylight comes in gently. The room is shown here with two different rugs: a cream one for calm, and a patterned one for a more layered look.
 
+## Shop the room
+
+- **Sofa:** [Luxe 108" Corduroy Sectional](https://www.wayfair.com/furniture/pdp/luxe-108-corduroy-sectional-hscl1030.html?piid=24516629){:target="_blank" rel="noopener"} by Home by Sean & Catherine Lowe, Wayfair
+- **Accent chairs:** [Vernon Barrel Accent Chair in light brown velvet](https://www.target.com/p/vernon-upholstered-barrel-accent-chair-light-brown-velvet-threshold-8482-designed-with-studio-mcgee/-/A-81828565){:target="_blank" rel="noopener"}, Threshold designed with Studio McGee, Target
+- **Painting:** IKEA Hallaryd, thrifted. It's no longer sold, so look for it secondhand.
+- **Rug:** [The cream textured rug](https://a.co/d/00nuv8dL){:target="_blank" rel="noopener"}, Amazon
+- **Pendant shades:** [Woven pendant shades](https://www.amazon.com/dp/B0C4XVB7T3){:target="_blank" rel="noopener"}, Amazon
+- **The lights inside them:** [Rechargeable lights](https://www.amazon.com/dp/B0BYD3ZXD6){:target="_blank" rel="noopener"}, Amazon. A renter-friendly trick: no wiring, and nothing to install.
+- **Throw:** Mine was hand woven. For a similar look, try this [chunky knit throw in brown](https://www.target.com/p/50-x60-chenille-chunky-knit-throw-blanket-madison-park/-/A-84690204?preselect=89487474){:target="_blank" rel="noopener"} by Madison Park, Target.
+
 *Some items in the photos may be digitally enhanced for presentation.*
 {: .photo-note}
