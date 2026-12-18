@@ -41,6 +41,7 @@ Sheer curtains hang high and wide, so the window feels taller and the daylight c
 - **Pendant shades:** [Woven pendant shades](https://www.amazon.com/dp/B0C4XVB7T3){:target="_blank" rel="noopener"}, Amazon
 - **The lights inside them:** [Rechargeable lights](https://www.amazon.com/dp/B0BYD3ZXD6){:target="_blank" rel="noopener"}, Amazon. A renter-friendly trick: no wiring, and nothing to install.
 - **Throw:** Mine was hand woven. For a similar look, try this [chunky knit throw in brown](https://www.target.com/p/50-x60-chenille-chunky-knit-throw-blanket-madison-park/-/A-84690204?preselect=89487474){:target="_blank" rel="noopener"} by Madison Park, Target.
+- **Curtains:** [Sheer pinch pleat curtains](https://www.amazon.com/dp/B07GSV6534){:target="_blank" rel="noopener"}, Amazon. I hung mine on a black rod.
 
 *Some items in the photos may be digitally enhanced for presentation.*
 {: .photo-note}
