@@ -21,6 +21,12 @@ A useful starting point is the 60, 30, 10 guideline.
 - **30 percent travertine and taupe** for upholstery, wood and stone
 - **10 percent umber** for lamps, frames and the legs of a chair
 
+## An example of a quiet palette
+
+<figure class="post-image"><img src="{{ '/images/quiet-palette-example.jpg' | relative_url }}" alt="A sunlit living room with warm plaster walls, a curved cream sofa with a charcoal throw, a palm in a clay vase, an olive pleated floor lamp and round marble tables on walnut bases. A large black and white brushstroke portrait print hangs above the sofa." loading="lazy" width="1120" height="1400"><figcaption><span class="credit">Inspiration image by <a href="https://unsplash.com/photos/mGI8b4KFoFM">Bilal Mansuri</a> on Unsplash (a 3D render)</span></figcaption></figure>
+
+Warm plaster walls and a cream sofa make up most of the room. Wood, the clay vase and the olive lamp sit in the middle, and the charcoal throw and black print are the small dark notes that keep it from feeling flat.
+
 ## Why the dark note matters
 
 Without umber, the palette can drift. A small amount of something dark gives the paler tones a point of contrast, and they look more luminous beside it.
