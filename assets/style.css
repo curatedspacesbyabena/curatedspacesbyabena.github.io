@@ -65,3 +65,9 @@ footer::before{content:"";display:block;height:32px;background:var(--chalk) url(
 
 /* Small note about photo editing, under a project */
 .photo-note { font-size: 0.8125rem; line-height: 1.5; color: #766859; }
+
+/* Watermark, bottom left of our own images */
+.wm{display:block;position:relative;overflow:hidden;container-type:inline-size}.wm::after{content:"curatedspacesbyabena";position:absolute;left:max(7px,3cqw);bottom:max(6px,2.5cqw);font:500 clamp(8px,2.5cqw,17px)/1.2 var(--text);letter-spacing:.01em;color:#fff;opacity:.92;text-shadow:0 0 2px #0009,0 1px 7px #0009;pointer-events:none}
+.pic .wm{height:100%}.pic .wm.crop img{height:108%}.post-image .wm.crop img{margin-bottom:-10%}
+.hung .wm{position:absolute;inset:26px}.hung .wm img{inset:0;width:100%;height:100%}
+@media(max-width:860px){.hung .wm{inset:18px}}
