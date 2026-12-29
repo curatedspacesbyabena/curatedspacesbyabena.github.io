@@ -89,7 +89,6 @@ footer::before{content:"";display:block;height:32px;background:var(--chalk) url(
 .w-process li p{grid-column:2;margin:.4em 0 1.7em;max-width:46ch}
 .w-form{display:grid;grid-template-columns:4fr 7fr;gap:clamp(32px,6vw,100px);padding:clamp(56px,8vw,110px) var(--gut) 0;align-items:start;scroll-margin-top:0}.w-form>div>p{max-width:40ch}.w-form h2{margin-bottom:.6em}.w-form p a{overflow-wrap:anywhere}
 .w-form form{grid-template-columns:1fr 1fr;gap:24px;align-items:end}.w-form input,.w-form select{height:54px}.w-form .full{grid-column:1/-1}.w-note{margin:14px 0 0;font-size:.95rem;color:var(--taupe)}.w-form ::placeholder{color:var(--taupe);opacity:1}
-.w-credit{padding:clamp(40px,5vw,64px) var(--gut) 0;margin:0;font-size:.875rem;line-height:1.5;color:var(--taupe)}
 html:has(.w-form){scroll-behavior:smooth}
 @media(max-width:860px){.w-band,.w-band.flip,.w-process,.w-form{grid-template-columns:1fr}.w-band.flip figure{order:0}.w-process{padding-right:0}.w-process>div{padding:0 var(--gut)}.w-process .wm{height:auto;aspect-ratio:4/5}}
 @media(max-width:560px){.w-form form{grid-template-columns:1fr}.top nav{gap:12px;white-space:nowrap}.w-hero{height:min(72svh,560px)}}
