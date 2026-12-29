@@ -39,7 +39,7 @@ After this you can edit from any browser. Each save goes live within a few minut
 
 **Choose what appears on the homepage.** Turn on **Show on the homepage**. The first three, by position, are shown. The newest journal posts appear automatically.
 
-**Add Instagram and TikTok.** Paste the full links in Name, email and social links. "Coming soon" becomes a working link.
+**Add Instagram and TikTok.** Paste the full links in Name, email and social links. Each one appears on the site once its link is added.
 
 **Use a contact form instead of an email button (optional).** Create a free form at https://formspree.io and paste its link into Contact form link. Check the monthly message limit on the free plan.
 
