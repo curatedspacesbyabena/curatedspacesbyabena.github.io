@@ -32,8 +32,8 @@
 <header class="top">
 <a class="mark" href="{{ '/' | relative_url }}">{{ set.brand }} <span>{{ set.byline }}</span></a>
 <nav aria-label="Main">
-{%- assign links = 'Journal|/journal/,Portfolio|/portfolio/,About|/about/,Work with us|/work-with-us/' | split: ',' -%}
-{%- for l in links -%}{%- assign x = l | split: '|' -%}<a href="{{ x[1] | relative_url }}"{% if page.url contains x[1] %} aria-current="{% if page.url == x[1] %}page{% else %}true{% endif %}"{% endif %}>{{ x[0] }}</a>{%- endfor -%}
+{%- assign links = 'Journal|/journal/,Portfolio|/portfolio/,Shop our finds|/shop-our-finds/,About|/about/,Work with us|/work-with-us/' | split: ',' -%}
+{%- for l in links -%}{%- assign x = l | split: '|' -%}<a href="{{ x[1] | relative_url }}"{% if page.url contains x[1] %} aria-current="{% if page.url == x[1] %}page{% else %}true{% endif %}"{% endif %}>{% if x[0] == 'Shop our finds' %}<span class="long">Shop our finds</span><span class="short">Shop</span>{% else %}{{ x[0] }}{% endif %}</a>{%- endfor -%}
 </nav></header>
 <main id="main">{{ content }}</main>
 <footer><div class="foot">

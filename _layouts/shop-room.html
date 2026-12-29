@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{%- assign r = site.data.shop.rooms | where: 'slug', page.room | first -%}
+<article class="s-room"><figure>{% include img.html src=r.image alt=r.image_alt full=true %}</figure>
+<div><h1>{{ r.name }}</h1><p>{{ r.intro }}</p>
+{% include shop-note.html %}
+<ul class="s-list">{% for f in r.finds %}
+<li><small>{{ f.kind }}</small><div><h2>{{ f.name }}</h2>{% if f.note and f.note != '' %}<p>{{ f.note }}</p>{% endif %}</div><a href="{{ f.link | escape }}" target="_blank" rel="{% if site.data.shop.earning %}sponsored {% endif %}noopener" aria-label="View {{ f.name | escape }} at {{ f.store }}, opens in a new tab">View at {{ f.store }}</a></li>{% endfor %}
+</ul></div></article>
+<section class="wrap more"><h2>More rooms</h2>{% include shop-tiles.html skip=page.room %}</section>

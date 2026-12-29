@@ -61,6 +61,32 @@ content:
           - { name: name, label: Color name, type: string }
           - { name: hex, label: "Color code, such as #E3DCD0", type: string }
       - { name: body, label: The story, type: rich-text }
+  - name: shop
+    label: Shop our finds
+    type: file
+    path: _data/shop.yml
+    fields:
+      - { name: earning, label: Some of these links can earn me money (changes the note on the pages), type: boolean, default: false }
+      - name: rooms
+        label: Rooms
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Room, type: string, required: true }
+          - { name: slug, label: Web address part (do not change), type: string, required: true }
+          - { name: image, label: Photo, type: image }
+          - { name: image_alt, label: Describe the photo in a few words, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - name: finds
+            label: Finds
+            type: object
+            list: true
+            fields:
+              - { name: kind, label: "What it is, such as Lamp", type: string }
+              - { name: name, label: Product name, type: string }
+              - { name: store, label: Store, type: string }
+              - { name: note, label: Short note (optional), type: string }
+              - { name: link, label: Link, type: string }
   - name: home
     label: Homepage words and photos
     type: file

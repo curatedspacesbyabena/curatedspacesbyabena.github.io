@@ -1,0 +1,1 @@
+<div class="s-tiles">{% for r in site.data.shop.rooms %}{% if r.finds.size > 0 and r.slug != include.skip %}{% capture u %}/shop-our-finds/{{ r.slug }}/{% endcapture %}<a class="card" href="{{ u | relative_url }}"><div class="pic">{% include img.html src=r.image alt=r.image_alt sizes="(max-width:860px) 46vw, 23vw" %}</div><h3>{{ r.name }}</h3></a>{% endif %}{% endfor %}</div>

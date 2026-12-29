@@ -1,0 +1,47 @@
+# Shop our finds. Each room with at least one find gets a tile. Swap a link here and it changes on the site.
+# Change earning to true once any link here can earn you money. The note on the pages changes by itself.
+earning: false
+rooms:
+  - name: Bedroom
+    slug: bedroom
+    image: /images/shop-bedroom.jpg
+    image_alt: A palm green bedroom with a rust velvet headboard, white bedding, a plum throw and framed African strip cloth
+    intro: Pieces I'd choose for a warm, layered bedroom like this one. They're close in feeling, not the exact pieces in the photo.
+    finds:
+      - { kind: Nightstand, name: Elmira Nightstand with 2 Drawers, store: Target, note: "Brown wood with dark metal pulls, from Threshold designed with Studio McGee.", link: "https://www.target.com/p/elmira-nightstand-brown-threshold-designed-with-studio-mcgee/-/A-94786014" }
+      - { kind: Bedding, name: Space Dyed Cotton Linen Duvet Cover and Sham Set, store: Target, note: "True Khaki is the warm neutral, from Threshold.", link: "https://www.target.com/p/space-dyed-cotton-linen-duvet-cover-sham-set-threshold/-/A-81902439" }
+      - { kind: Pillow, name: Extra long mudcloth lumbar pillow cover, store: Etsy, note: "White and black, 14 by 42 inches, from the shop Krinto.", link: "https://www.etsy.com/listing/853871405/extra-long-lumbar-pillow-african-pillow" }
+      - { kind: Lamp, name: Ceramic Table Lamp in tan, store: Target, note: "From Threshold designed with Studio McGee.", link: "https://www.target.com/p/ceramic-table-lamp-tan-threshold-8482-designed-with-studio-mcgee/-/A-89671005" }
+  - name: Living room
+    slug: living-room
+    image: /images/shop-living-room.jpg
+    image_alt: An ivory paneled living room with a rust curved sofa, navy chairs, a burl wood coffee table and a large abstract painting
+    intro: These are the pieces from my own living room, not the ones in this photo. Where I couldn't link the exact one, I found something close.
+    finds:
+      - { kind: Sofa, name: "Luxe 108\" Corduroy Sectional", store: Wayfair, note: "By Home by Sean & Catherine Lowe. Mine is charcoal.", link: "https://www.wayfair.com/furniture/pdp/luxe-108-corduroy-sectional-hscl1030.html?piid=24516629" }
+      - { kind: Accent chairs, name: Vernon Barrel Accent Chair, store: Target, note: "Mine is light brown velvet, and it comes in other colors. From Threshold designed with Studio McGee.", link: "https://www.target.com/p/vernon-upholstered-barrel-accent-chair-light-brown-velvet-threshold-8482-designed-with-studio-mcgee/-/A-81828565" }
+      - { kind: Rug, name: Cream textured rug, store: Amazon, note: "", link: "https://a.co/d/00nuv8dL" }
+      - { kind: Pendant shades, name: Woven pendant shades, store: Amazon, note: "Hung without any wiring.", link: "https://www.amazon.com/dp/B0C4XVB7T3" }
+      - { kind: Lights inside the shades, name: Rechargeable lights, store: Amazon, note: "Renter friendly, with nothing to install.", link: "https://www.amazon.com/dp/B0BYD3ZXD6" }
+      - { kind: Throw, name: Chunky knit throw in brown, store: Target, note: "By Madison Park. Mine was hand woven, and this one is similar.", link: "https://www.target.com/p/50-x60-chenille-chunky-knit-throw-blanket-madison-park/-/A-84690204?preselect=89487474" }
+      - { kind: Curtains, name: Sheer pinch pleat curtains, store: Amazon, note: "I hung mine on a black rod.", link: "https://www.amazon.com/dp/B07GSV6534" }
+  - name: Dining room
+    slug: dining-room
+    image: /images/home-clay-dining-room.jpg
+    image_alt: A clay dining room with a plum linen tablecloth and dark bentwood chairs with cane seats
+    intro: Pieces I'd choose for a dining room with this much warmth. They're close in feeling, not the exact pieces in the photo.
+    finds:
+      - { kind: Table, name: "40\" Astrid Round Dining Table", store: Target, note: "Walnut finish, from Threshold.", link: "https://www.target.com/p/40-astrid-mid-century-round-dining-table-with-fixed-top-threshold/-/A-82643167" }
+      - { kind: Chairs, name: Ceylon Woven and Wood Dining Chair, store: Target, note: "Brown woven seat and back, from Threshold.", link: "https://www.target.com/p/ceylon-woven-and-wood-dining-chair-brown-natural-threshold-8482/-/A-53032333" }
+      - { kind: Bowl, name: Chiseled Wood Pedestal Bowl, store: Target, note: "Leave it empty or fill it with fruit. From Threshold.", link: "https://www.target.com/p/11-34-x6-34-chiseled-wood-pedestal-bowl-brown-threshold-8482/-/A-1010602209" }
+      - { kind: Curtains, name: Blackout Velvet Curtain Panel, store: Target, note: "Hang them high and wide. From Threshold.", link: "https://www.target.com/p/blackout-velvet-window-curtain-panel-threshold/-/A-82553723" }
+  - name: Office
+    slug: office
+    image: /images/shop-office.jpg
+    image_alt: A home office with a dark wood desk, a leather chair, olive linen curtains and a framed indigo cloth
+    intro: Pieces I'd choose for a quiet place to work. They're close in feeling, not the exact pieces in the photo.
+    finds:
+      - { kind: Desk, name: Lupine Reeded Desk with Drawer, store: Target, note: "Walnut finish with rounded corners, from Threshold.", link: "https://www.target.com/p/lupine-reeded-desk-with-drawer-walnut-threshold-8482/-/A-94836883" }
+      - { kind: Lamp, name: Crosby Schoolhouse Desk Lamp, store: Target, note: "Black with an adjustable arm, from Threshold.", link: "https://www.target.com/p/crosby-schoolhouse-desk-lamp-black-threshold-8482/-/A-17303197" }
+      - { kind: Rug, name: Pine Brook Diamond Persian Style Rug, store: Target, note: "Faded blue, from Threshold designed with Studio McGee.", link: "https://www.target.com/p/pine-brook-diamond-persian-style-rug-threshold-designed-with-studio-mcgee/-/A-82225376" }
+      - { kind: Frame, name: Wood Matted Wall Frame, store: Target, note: "Frame a piece of patterned cloth in it. From Threshold.", link: "https://www.target.com/p/wood-matted-wall-frame-midtone-woodgrain-threshold/-/A-83901670" }
