@@ -32,7 +32,7 @@
 <header class="top">
 <a class="mark" href="{{ '/' | relative_url }}">{{ set.brand }} <span>{{ set.byline }}</span></a>
 <nav aria-label="Main">
-{%- assign links = 'Journal|/journal/,Portfolio|/portfolio/,About|/about/,Contact|/contact/' | split: ',' -%}
+{%- assign links = 'Journal|/journal/,Portfolio|/portfolio/,About|/about/,Work with us|/work-with-us/' | split: ',' -%}
 {%- for l in links -%}{%- assign x = l | split: '|' -%}<a href="{{ x[1] | relative_url }}"{% if page.url contains x[1] %} aria-current="{% if page.url == x[1] %}page{% else %}true{% endif %}"{% endif %}>{{ x[0] }}</a>{%- endfor -%}
 </nav></header>
 <main id="main">{{ content }}</main>

@@ -3,6 +3,7 @@ title: A first room transformation
 type: Room transformation
 order: 6
 featured: false
+published: false
 own_work: false
 summary: Before and after, side by side, once the first room is ready to share.
 before: ""

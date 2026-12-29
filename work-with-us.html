@@ -1,0 +1,48 @@
+---
+layout: default
+title: Work with us
+description: Interior design for one room or a whole home, from the first mood board to styling day. See how it works and tell me about your space.
+permalink: /work-with-us/
+image: /images/work-hero.jpg
+---
+{%- assign set = site.data.settings -%}
+<section class="w-hero">{% include img.html src="/images/work-hero.jpg" alt="A bright classic living room with a rust velvet sofa, olive green curtains, a large abstract painting and a carved wooden stool" eager=true %}
+<div><h1>Interior design, one room at a time</h1><p>From the first mood board to the last pillow, for homes you want to come back to.</p></div></section>
+
+<section class="w-band"><figure>{% include img.html src="/images/work-feels-like-you.jpg" alt="A light sitting corner with an olive velvet armchair, linen curtains, a carved wooden stool and a painting in green and rust" full=true %}</figure>
+<div><h2>A room that feels like you</h2><p>I'm Abena. I design warm, timeless rooms with a quiet base and one or two pieces that carry the story: a painting, a carved stool, a cloth with some history.</p><p>I start with how you live, not with what's in the stores. Then I help you choose what to keep, what to change and what to leave out.</p><a class="button light" href="#inquiry">Tell me about your space</a></div></section>
+
+<section class="wrap"><div class="sec-head"><h2>Three ways to work together</h2></div>
+<div class="three w-ways">
+<div><div class="pic">{% include img.html src="/images/work-home-visit.jpg" alt="A mustard velvet armchair and a carved stool against indigo paneled walls" sizes="(max-width:560px) 92vw, 30vw" %}</div><h3>Home visit</h3><p>A 90-minute walk through your rooms with honest advice, followed by a short written summary you can act on yourself.</p></div>
+<div><div class="pic">{% include img.html src="/images/work-room-design.jpg" alt="Clay, ochre, olive and plum paint samples brushed on a plaster wall above a wooden stepladder" sizes="(max-width:560px) 92vw, 30vw" %}</div><h3>Room design</h3><p>A mood board, a layout and a shopping list with links, plus one round of changes. You order and set up at your own pace.</p></div>
+<div><div class="pic">{% include img.html src="/images/work-styling.jpg" alt="A clay bedroom with olive bedding, a rust throw and woven baskets on the wall" sizes="(max-width:560px) 92vw, 30vw" %}</div><h3>Room design and styling</h3><p>Everything in room design, plus help with ordering and a styling day in your home, when it all comes together.</p></div>
+</div>
+<p class="w-center"><a class="button" href="#inquiry">Tell me about your space</a></p></section>
+
+<section class="w-process"><figure>{% include img.html src="/images/work-process.jpg" alt="A light living room with linen curtains, a dark sculptural wood table and a clay pot of branches" sizes="(max-width:860px) 100vw, 50vw" %}</figure>
+<div><h2>How it works</h2><ol>
+<li><h3>We talk</h3><p>You tell me how you live, what you love, what isn't working and what you'd like to spend.</p></li>
+<li><h3>You see the direction</h3><p>I put together a mood board with colors, materials and the overall feeling, so we agree before anything is bought.</p></li>
+<li><h3>I design the room</h3><p>You get a layout that fits your space and a shopping list with links, with one round of changes included.</p></li>
+<li><h3>It comes together</h3><p>Shop the list yourself, or have me help with ordering and come over to place, hang and style everything.</p></li>
+</ol></div></section>
+
+<section class="w-band flip"><figure>{% include img.html src="/images/work-whole-home.jpg" alt="A striped indigo throw over a rust sofa beside a brass lamp and a stack of old books" sizes="(max-width:860px) 100vw, 45vw" %}</figure>
+<div><h2>More than one room?</h2><p>Moving into a new home, or ready to change several rooms? Send me the full list. We'll put the rooms in order, start with the one you'll use most, and keep them feeling like one home.</p><a class="button light" href="#inquiry">Share your list</a></div></section>
+
+<section class="w-form" id="inquiry"><div><h2>Work with us</h2><p>Tell me a little about your space. Short answers are fine, and I'll write back to set up a first conversation.</p><p>Prefer to write your own note? Email <a href="mailto:{{ set.email }}">{{ set.email }}</a>. Collaborations and hellos are welcome there too.</p>{% include social.html %}</div>
+<form {% if set.form_link and set.form_link != "" %}action="{{ set.form_link }}" method="post"{% else %}action="mailto:{{ set.email }}?subject=Design%20inquiry" method="post" enctype="text/plain" data-email="{{ set.email }}"{% endif %}>
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Your email<input name="email" type="email" autocomplete="email" required></label>
+<label class="full">What would you like help with?<select name="service"><option>Room design</option><option>Room design and styling</option><option>Home visit</option><option>Several rooms or a new home</option><option>Not sure yet</option></select></label>
+<label>Which room or rooms?<input name="rooms" required></label>
+<label>City<input name="city" autocomplete="address-level2" required></label>
+<label>When would you like to start?<select name="start"><option>As soon as possible</option><option>In the next 1 to 3 months</option><option>Later than that</option><option>Just exploring</option></select></label>
+<label>Budget for furniture and decor<input name="budget" placeholder="A rough number is fine"></label>
+<label class="full">Pinterest board or inspiration link, if you have one<input name="inspiration" type="url" placeholder="https://"></label>
+<label class="full">What do you want this space to feel like?<textarea name="message" rows="5" required></textarea></label>
+<div class="full"><button class="button">{% if set.form_link and set.form_link != "" %}Send inquiry{% else %}Continue in email{% endif %}</button>
+{% unless set.form_link and set.form_link != "" %}<p class="w-note" role="status">This opens your email app with your answers filled in, ready to send.</p>{% endunless %}</div>
+</form></section>
+<p class="w-credit">The rooms on this page are concept images made with AI.</p>
