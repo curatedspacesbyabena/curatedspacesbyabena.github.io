@@ -87,6 +87,23 @@ content:
               - { name: store, label: Store, type: string }
               - { name: note, label: Short note (optional), type: string }
               - { name: link, label: Link, type: string }
+  - name: shop_products
+    label: Shop our finds, products
+    type: file
+    path: _data/shop_products.yml
+    fields:
+      - name: products
+        label: Products
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Short id (do not change), type: string, required: true }
+          - { name: name, label: Product name, type: string }
+          - { name: store, label: Store, type: string }
+          - { name: note, label: Short note, type: string }
+          - { name: image, label: Photo link, type: string }
+          - { name: link, label: Store link, type: string }
+          - { name: fit, label: "Photo fit (whole, low or empty)", type: string }
   - name: home
     label: Homepage words and photos
     type: file

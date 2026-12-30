@@ -107,3 +107,20 @@ html:has(.w-form){scroll-behavior:smooth}
 @media(max-width:1100px){.s-list li{grid-template-columns:1fr auto}.s-list small{grid-column:1/-1}}
 @media(max-width:860px){.s-tiles{grid-template-columns:1fr 1fr}.s-room{grid-template-columns:1fr}.s-room>figure{position:static}}
 @media(max-width:560px){.top nav{gap:8px;font-size:clamp(.86rem,4.1vw,1.0625rem)}.top .long{display:none}.top .short{display:inline}.more .s-tiles{gap:10px}.s-tiles h3{font-size:1.2rem}.s-list li{grid-template-columns:1fr}}
+/* Shop by piece */
+.s-cats{padding-top:clamp(48px,6vw,88px)}.s-cats>h2{margin:0 0 .7em}
+.c-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.6vw,24px)}
+.c-tiles>*{display:block;color:inherit;text-decoration:none}.c-tiles h3{margin:.7em 0 0;font-size:1.35rem}
+.p-pic{display:block;aspect-ratio:4/5;background:#F1ECE4;overflow:hidden}.p-pic img{display:block;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
+.p-pic.whole img{object-fit:contain;padding:7%;box-sizing:border-box}
+.p-head{padding:clamp(32px,4vw,60px) var(--gut) 0}.p-head h1{font-size:clamp(2.3rem,4vw,3.6rem);margin:.35em 0 0}.p-head h1+p{margin:.9em 0 0;max-width:56ch;font-size:1.125rem}
+.p-back{font-size:1rem;color:var(--taupe)}
+.p-group{padding-top:clamp(40px,5vw,68px)}.p-group h2{margin:0 0 .8em}
+.p-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(32px,3.6vw,56px) clamp(14px,2vw,30px)}
+.p-grid a{display:block;color:inherit;text-decoration:none}.p-grid h3{margin:.8em 0 0;font-size:1.25rem;line-height:1.3}.p-grid p{margin:.3em 0 0;font-size:1rem;line-height:1.45;color:var(--taupe)}
+.p-grid .go{display:inline-block;margin-top:.6em;font-weight:500;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px}
+.p-grid a:hover .go,.c-tiles a:hover h3{color:var(--brown,#4A3F36)}
+@media(max-width:1000px){.p-grid{grid-template-columns:repeat(3,1fr)}.c-tiles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.p-grid,.c-tiles{grid-template-columns:1fr 1fr}.p-grid h3{font-size:1.12rem}.p-grid p{font-size:.95rem}}
+.p-pic.sq{aspect-ratio:1}.p-pic.low img{object-position:bottom}.s-room.hero{align-items:center}.s-room .button{margin-top:1.8em}.s-room .p-back{display:inline-block;margin-bottom:.8em}
+.c-tiles h3,.s-tiles h3{text-align:center}

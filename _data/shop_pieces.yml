@@ -1,0 +1,241 @@
+# The tiles under each room in Shop our finds, and which products each one holds.
+bedroom:
+  - name: "Rugs"
+    slug: rugs
+    title: "Bedroom rugs"
+    intro: "Soft ones, patterned ones and a few with real history. I like a rug big enough to show on both sides of the bed."
+    groups:
+      - name: ""
+        products: [belfast, valencia, keita, florence, combe, vienne, moroccanivory, moroccanblack, moroccantaupe]
+  - name: "Nightstands"
+    slug: nightstands
+    title: "Nightstands"
+    intro: "Drawers for the things you want near you, and a round table for when you want something lighter."
+    groups:
+      - name: ""
+        products: [wilkins, elmira, elegante, forma, terrane]
+  - name: "Bedding"
+    slug: bedding
+    title: "Bedding"
+    intro: "Quilts and duvet covers in quiet colors with some texture to them."
+    groups:
+      - name: ""
+        products: [quilt, granby, casaluna, loden, spacedyed]
+  - name: "Lamps"
+    slug: lamps
+    title: "Bedroom lamps"
+    intro: "Table lamps for the nightstand and floor lamps for the corner. These are lamps I've picked out while designing bedrooms."
+    groups:
+      - name: "Table lamps"
+        products: [stafford, paper, georgie, bronwyn, walden, cienega, pebble, arie, oban, ceramic]
+      - name: "Floor lamps"
+        products: [vale, amber, keystone, modern]
+  - name: "Vases"
+    slug: vases
+    title: "Vases"
+    intro: "One good vase with a few branches is often enough."
+    groups:
+      - name: ""
+        products: [arnette, agedjar, judy, rustic]
+  - name: "Beds"
+    slug: beds
+    title: "Beds"
+    intro: "Upholstered curves and warm wood."
+    square: true
+    groups:
+      - name: ""
+        products: [adelaide, rayna, anneli, mabel, parker, pierce, ayra]
+  - name: "Dressers"
+    slug: dressers
+    title: "Dressers"
+    intro: "Walnut and pale oak, in a few widths."
+    square: true
+    groups:
+      - name: ""
+        products: [tate, winston, lola, raine]
+  - name: "Pillows and throws"
+    slug: pillows-and-throws
+    title: "Pillows and throws"
+    intro: "An easy way to bring in color and pattern."
+    square: true
+    groups:
+      - name: "Pillows"
+        products: [mudcloth, cognac, burgundy, burntorange, tuscany, lucetta, greenvelvet, floral]
+      - name: "Throws"
+        products: [stella, bubble, crossstitch]
+  - name: "Curtains"
+    slug: curtains
+    title: "Curtains"
+    intro: "Hang them high and wide, and let them touch the floor."
+    groups:
+      - name: ""
+        products: [linensheer, java, rod]
+  - name: "Chairs and benches"
+    slug: chairs-and-benches
+    title: "Chairs and benches"
+    intro: "Somewhere to sit that isn't the bed."
+    square: true
+    groups:
+      - name: ""
+        products: [salon, keane, zebra, alice]
+living-room:
+  - name: "Sofas"
+    slug: sofas
+    title: "Sofas"
+    intro: "The sectional is the one I have at home. The curved ones are from rooms I've been designing."
+    square: true
+    groups:
+      - name: ""
+        products: [curvedsofa, luxe, kendall]
+  - name: "Chairs and stools"
+    slug: chairs-and-stools
+    title: "Chairs and stools"
+    intro: "Extra seats that hold their own next to the sofa."
+    square: true
+    groups:
+      - name: ""
+        products: [vernon, salon, zebra, alice]
+  - name: "Rugs"
+    slug: rugs
+    title: "Living room rugs"
+    intro: "Go big enough for the front legs of the sofa and chairs to sit on it."
+    groups:
+      - name: ""
+        products: [florence, combe, valencia, belfast, moroccanivory, moroccantaupe, vienne, keita, kashan2]
+  - name: "Lamps"
+    slug: lamps
+    title: "Living room lamps"
+    intro: "A floor lamp beside the sofa and a table lamp across the room make the evening feel warmer."
+    groups:
+      - name: "Floor lamps"
+        products: [vale, amber, keystone, modern]
+      - name: "Table lamps"
+        products: [georgie, walden, oban, arie, ceramic, paper]
+  - name: "Side tables"
+    slug: side-tables
+    title: "Side tables"
+    intro: "Just enough room for a lamp, a plant or a cup of tea."
+    square: true
+    groups:
+      - name: ""
+        products: [winslow, pedestal, terrane]
+  - name: "Pillows and throws"
+    slug: pillows-and-throws
+    title: "Pillows and throws"
+    intro: "An easy way to bring in color and pattern."
+    square: true
+    groups:
+      - name: "Pillows"
+        products: [burntorange, burgundy, tuscany, greenvelvet, floral, cognac, lucetta, mudcloth]
+      - name: "Throws"
+        products: [chunky, stella, bubble, crossstitch]
+  - name: "Curtains"
+    slug: curtains
+    title: "Curtains"
+    intro: "Hang them high and wide, and let them touch the floor."
+    groups:
+      - name: ""
+        products: [java, linensheer, velvetpanel, rod]
+  - name: "Vases and accents"
+    slug: vases-and-accents
+    title: "Vases and accents"
+    intro: "Small pieces for the coffee table, mantel and shelves."
+    groups:
+      - name: ""
+        products: [agedjar, arnette, judy, rustic, claridge, emmett, luce, madeira]
+  - name: "Plants"
+    slug: plants
+    title: "Plants"
+    intro: "Faux greenery and something nice to put it in."
+    groups:
+      - name: ""
+        products: [olive72, olive82, pothos, eucalyptus, planter]
+  - name: "Art"
+    slug: art
+    title: "Art"
+    intro: "Landscapes with some mood, and a frame for something of your own."
+    square: true
+    groups:
+      - name: ""
+        products: [wooded, field, frame]
+dining-room:
+  - name: "Tables and chairs"
+    slug: tables-and-chairs
+    title: "Tables and chairs"
+    intro: "A round table and woven chairs for a room that feels relaxed."
+    square: true
+    groups:
+      - name: ""
+        products: [astrid, ceylon]
+  - name: "Rugs"
+    slug: rugs
+    title: "Dining room rugs"
+    intro: "Patterned rugs are kind to dining rooms. Leave enough rug for the chairs to stay on it when they're pulled out."
+    groups:
+      - name: ""
+        products: [combe, kashmar, kashan1, kashan2, belfast, pinebrook]
+  - name: "Bowls and candle holders"
+    slug: bowls-and-candle-holders
+    title: "Bowls and candle holders"
+    intro: "For the middle of the table."
+    square: true
+    groups:
+      - name: "Bowls"
+        products: [chiseled, madeira, darkbowl]
+      - name: "Candle holders"
+        products: [claridge, emmett, luce, gold3]
+  - name: "Vases"
+    slug: vases
+    title: "Vases"
+    intro: "Fill one with tall branches and leave the rest of the table simple."
+    groups:
+      - name: ""
+        products: [agedjar, arnette, rustic, judy, eucalyptus]
+  - name: "Curtains"
+    slug: curtains
+    title: "Curtains"
+    intro: "Velvet for a moody dining room, linen for an airy one."
+    groups:
+      - name: ""
+        products: [velvetpanel, java, linensheer, rod]
+office:
+  - name: "Desks and lamps"
+    slug: desks-and-lamps
+    title: "Desks and lamps"
+    intro: "Start with the desk, then give it good light."
+    groups:
+      - name: "Desks"
+        products: [lupine]
+      - name: "Lamps"
+        products: [crosby, arie, walden, cienega, oban]
+  - name: "Rugs"
+    slug: rugs
+    title: "Office rugs"
+    intro: "Deep blues and reds that make an office feel settled."
+    groups:
+      - name: ""
+        products: [kashan1, kashan2, kashmar, kashan3, pinebrook]
+  - name: "Art and frames"
+    slug: art-and-frames
+    title: "Art and frames"
+    intro: "Something worth looking up at."
+    square: true
+    groups:
+      - name: ""
+        products: [wooded, field, frame]
+  - name: "Vases"
+    slug: vases
+    title: "Vases"
+    intro: "One simple vase on the desk or shelf."
+    groups:
+      - name: ""
+        products: [judy, rustic, arnette, agedjar]
+  - name: "Books and plants"
+    slug: books-and-plants
+    title: "Books and plants"
+    intro: "To fill the shelves without cluttering them."
+    groups:
+      - name: "Books"
+        products: [arranging, artofhome]
+      - name: "Plants"
+        products: [pothos, olive72, olive82, planter]

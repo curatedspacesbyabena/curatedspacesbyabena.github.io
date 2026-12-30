@@ -1,0 +1,2 @@
+{%- assign cats = site.data.shop_pieces[include.room] -%}
+<div class="c-tiles">{% for c in cats %}{% if c.slug != include.skip %}{% assign pid = c.groups[0].products[0] %}{% assign p = site.data.shop_products.products | where: 'id', pid | first %}{% capture u %}/shop-our-finds/{{ include.room }}/{{ c.slug }}/{% endcapture %}<a href="{{ u | relative_url }}">{% include shop-photo.html p=p alt='' %}<h3>{{ c.name }}</h3></a>{% endif %}{% endfor %}</div>
