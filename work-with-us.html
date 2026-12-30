@@ -14,7 +14,7 @@ image: /images/work-hero.jpg
 
 <section class="wrap"><div class="sec-head"><h2>Three ways to work together</h2></div>
 <div class="three w-ways">
-<div><div class="pic">{% include img.html src="/images/work-home-visit.jpg" alt="A mustard velvet armchair and a carved stool against indigo paneled walls" sizes="(max-width:560px) 92vw, 30vw" %}</div><h3>Home visit</h3><p>A 90-minute walk through your rooms with honest advice, followed by a short written summary you can act on yourself.</p></div>
+<div><div class="pic">{% include img.html src="/images/work-home-visit.jpg" alt="A mustard velvet armchair and a carved stool against indigo paneled walls" sizes="(max-width:560px) 92vw, 30vw" %}</div><h3>Home visit or virtual consultation</h3><p>A 90-minute walk through your rooms, in person or by video call, with honest advice, followed by a short written summary you can act on yourself.</p></div>
 <div><div class="pic">{% include img.html src="/images/work-room-design.jpg" alt="Clay, ochre, olive and plum paint samples brushed on a plaster wall above a wooden stepladder" sizes="(max-width:560px) 92vw, 30vw" %}</div><h3>Room design</h3><p>A mood board, a layout and a shopping list with links, plus one round of changes. You order and set up at your own pace.</p></div>
 <div><div class="pic">{% include img.html src="/images/work-styling.jpg" alt="A clay bedroom with olive bedding, a rust throw and woven baskets on the wall" sizes="(max-width:560px) 92vw, 30vw" %}</div><h3>Room design and styling</h3><p>Everything in room design, plus help with ordering and a styling day in your home, when it all comes together.</p></div>
 </div>
@@ -35,7 +35,7 @@ image: /images/work-hero.jpg
 <form {% if set.form_link and set.form_link != "" %}action="{{ set.form_link }}" method="post"{% else %}action="mailto:{{ set.email }}?subject=Design%20inquiry" method="post" enctype="text/plain" data-email="{{ set.email }}"{% endif %}>
 <label>Your name<input name="name" autocomplete="name" required></label>
 <label>Your email<input name="email" type="email" autocomplete="email" required></label>
-<label class="full">What would you like help with?<select name="service"><option>Room design</option><option>Room design and styling</option><option>Home visit</option><option>Several rooms or a new home</option><option>Not sure yet</option></select></label>
+<label class="full">What would you like help with?<select name="service"><option>Home visit or virtual consultation</option><option>Room design</option><option>Room design and styling</option><option>Several rooms or a new home</option><option>Not sure yet</option></select></label>
 <label>Which room or rooms?<input name="rooms" required></label>
 <label>City<input name="city" autocomplete="address-level2" required></label>
 <label>When would you like to start?<select name="start"><option>As soon as possible</option><option>In the next 1 to 3 months</option><option>Later than that</option><option>Just exploring</option></select></label>

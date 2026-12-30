@@ -2,8 +2,9 @@
 title: A quiet palette of limewash, travertine and umber
 category: Color palettes
 summary: Five soft, earthy colors that work together in almost any room, and how much of each to use.
-image: https://images.unsplash.com/photo-1643569556871-91ec60671ed7
-image_alt: A round, sand-colored ceramic vase against a warm beige background
+image: /images/quiet-palette-limewash-room.jpg
+image_alt: A living room with beige limewash walls, a cream sofa, a rough travertine table, a dark carved stool and framed African cloth
+image_note: Concept image made with AI
 palette:
   - { name: Chalk, hex: "#FBF9F5" }
   - { name: Limewash, hex: "#E3DCD0" }
