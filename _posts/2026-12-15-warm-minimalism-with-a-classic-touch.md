@@ -2,8 +2,9 @@
 title: Warm minimalism, with a classic touch
 category: Learning notes
 summary: What the style means to me, and how classic details keep a simple room from feeling bare.
-image: https://images.unsplash.com/photo-1589271243958-d61e12b61b97
-image_alt: A dark vase with dried stems on a wooden ledge above a cream bedspread
+image: /images/warm-minimalism-gilt-mirror.jpg
+image_alt: An antique gilt mirror above a simple walnut console, with olive branches in a clay vase, a dark wooden bowl and a patterned rug
+image_note: Concept image made with AI
 ---
 Minimalism is often described by what it removes. Warm minimalism is more interested in what stays: the wood, the linen, the light, the one lamp you reach for every evening.
 
