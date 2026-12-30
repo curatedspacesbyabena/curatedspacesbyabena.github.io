@@ -39,10 +39,10 @@ Sheer curtains hang high and wide, so the window feels taller and the daylight c
 - **Accent chairs:** [Vernon Barrel Accent Chair in light brown velvet](https://www.target.com/p/vernon-upholstered-barrel-accent-chair-light-brown-velvet-threshold-8482-designed-with-studio-mcgee/-/A-81828565){:target="_blank" rel="noopener"}, Threshold designed with Studio McGee, Target
 - **Painting:** IKEA Hallaryd, thrifted. It's no longer sold, so look for it secondhand.
 - **Rug:** [The cream textured rug](https://a.co/d/00nuv8dL){:target="_blank" rel="noopener"}, Amazon
-- **Pendant shades:** [Woven pendant shades](https://www.amazon.com/dp/B0C4XVB7T3){:target="_blank" rel="noopener"}, Amazon
-- **The lights inside them:** [Rechargeable lights](https://www.amazon.com/dp/B0BYD3ZXD6){:target="_blank" rel="noopener"}, Amazon. A renter-friendly trick: no wiring, and nothing to install.
+- **Pendant shades:** [Woven pendant shades](https://www.amazon.com/dp/B0C4XVB7T3?tag=curatedspa023-20){:target="_blank" rel="sponsored noopener"}, Amazon
+- **The lights inside them:** [Rechargeable lights](https://www.amazon.com/dp/B0BYD3ZXD6?tag=curatedspa023-20){:target="_blank" rel="sponsored noopener"}, Amazon. A renter-friendly trick: no wiring, and nothing to install.
 - **Throw:** Mine was hand woven. For a similar look, try this [chunky knit throw in brown](https://www.target.com/p/50-x60-chenille-chunky-knit-throw-blanket-madison-park/-/A-84690204?preselect=89487474){:target="_blank" rel="noopener"} by Madison Park, Target.
-- **Curtains:** [Sheer pinch pleat curtains](https://www.amazon.com/dp/B07GSV6534){:target="_blank" rel="noopener"}, Amazon. I hung mine on a black rod.
+- **Curtains:** [Sheer pinch pleat curtains](https://www.amazon.com/dp/B07GSV6534?tag=curatedspa023-20){:target="_blank" rel="sponsored noopener"}, Amazon. I hung mine on a black rod.
 
 *Some items in the photos may be digitally enhanced for presentation.*
 {: .photo-note}

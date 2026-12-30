@@ -1,6 +1,8 @@
 # Shop our finds. Each room with at least one find gets a tile. Swap a link here and it changes on the site.
 # Change earning to true once any link here can earn you money. The note on the pages changes by itself.
 earning: false
+# Amazon links earn on their own. Their note shows only on pages that have Amazon links.
+amazon: true
 rooms:
   - name: Bedroom
     slug: bedroom
@@ -21,10 +23,10 @@ rooms:
       - { kind: Sofa, name: "Luxe 108\" Corduroy Sectional", store: Wayfair, note: "By Home by Sean & Catherine Lowe. Mine is charcoal.", link: "https://www.wayfair.com/furniture/pdp/luxe-108-corduroy-sectional-hscl1030.html?piid=24516629" }
       - { kind: Accent chairs, name: Vernon Barrel Accent Chair, store: Target, note: "Mine is light brown velvet, and it comes in other colors. From Threshold designed with Studio McGee.", link: "https://www.target.com/p/vernon-upholstered-barrel-accent-chair-light-brown-velvet-threshold-8482-designed-with-studio-mcgee/-/A-81828565" }
       - { kind: Rug, name: Cream textured rug, store: Amazon, note: "", link: "https://a.co/d/00nuv8dL" }
-      - { kind: Pendant shades, name: Woven pendant shades, store: Amazon, note: "Hung without any wiring.", link: "https://www.amazon.com/dp/B0C4XVB7T3" }
-      - { kind: Lights inside the shades, name: Rechargeable lights, store: Amazon, note: "Renter friendly, with nothing to install.", link: "https://www.amazon.com/dp/B0BYD3ZXD6" }
+      - { kind: Pendant shades, name: Woven pendant shades, store: Amazon, note: "Hung without any wiring.", link: "https://www.amazon.com/dp/B0C4XVB7T3?tag=curatedspa023-20" }
+      - { kind: Lights inside the shades, name: Rechargeable lights, store: Amazon, note: "Renter friendly, with nothing to install.", link: "https://www.amazon.com/dp/B0BYD3ZXD6?tag=curatedspa023-20" }
       - { kind: Throw, name: Chunky knit throw in brown, store: Target, note: "By Madison Park. Mine was hand woven, and this one is similar.", link: "https://www.target.com/p/50-x60-chenille-chunky-knit-throw-blanket-madison-park/-/A-84690204?preselect=89487474" }
-      - { kind: Curtains, name: Sheer pinch pleat curtains, store: Amazon, note: "I hung mine on a black rod.", link: "https://www.amazon.com/dp/B07GSV6534" }
+      - { kind: Curtains, name: Sheer pinch pleat curtains, store: Amazon, note: "I hung mine on a black rod.", link: "https://www.amazon.com/dp/B07GSV6534?tag=curatedspa023-20" }
   - name: Dining room
     slug: dining-room
     image: /images/home-clay-dining-room.jpg
