@@ -12,7 +12,7 @@ palette:
   - { name: Taupe, hex: "#766859" }
   - { name: Umber, hex: "#352C25" }
 ---
-This is the palette behind this website. It moves from nearly white to deep brown without ever turning gray, which is what keeps it feeling warm.
+This is the palette I reach for when I want a room to feel calm but not cold. It moves from nearly white to deep brown without ever turning gray, which is what keeps it feeling warm.
 
 ## How much of each
 
