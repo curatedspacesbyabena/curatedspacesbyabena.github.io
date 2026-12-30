@@ -2,8 +2,10 @@
 title: Welcome to the journal
 category: My journey
 summary: Why I'm starting Curated Spaces, and what you can expect to find here.
-image: https://images.unsplash.com/photo-1772797583328-f83bc3f94f80
-image_alt: Afternoon light across a living room with wooden shelving and plants
+image: /images/welcome-empty-room.jpg
+image_alt: An empty classic room in morning light, with a marble fireplace, three paint samples on the wall and fabric swatches on a carved stool
+image_note: Concept image made with AI
+tile_focus: 73% 50%
 ---
 Every room starts with a feeling, long before there is furniture in it. This journal starts the same way.
 

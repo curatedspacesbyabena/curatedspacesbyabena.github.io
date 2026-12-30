@@ -7,8 +7,8 @@ layout: default
 <p class="wall-credit">{% include credit.html src=h.hero_image %}</p>
 <section class="wrap"><div class="sec-head"><h2>From the journal</h2><a href="{{ '/journal/' | relative_url }}">All journal entries</a></div>
 <div class="lead">{% assign f = site.posts.first %}
-<a class="lead-main" href="{{ f.url | relative_url }}"><div class="pic">{% include img.html src=f.image alt=f.image_alt sizes="(max-width:860px) 92vw, 55vw" %}</div><h3>{{ f.title }}</h3><p>{{ f.summary }}</p></a>
-<div class="lead-list">{% for p in site.posts offset: 1 limit: 3 %}<a href="{{ p.url | relative_url }}"><div class="pic">{% include img.html src=p.image alt=p.image_alt sizes="160px" %}</div><div><p>{{ p.category }}</p><h3>{{ p.title }}</h3></div></a>{% endfor %}</div></div></section>
+<a class="lead-main" href="{{ f.url | relative_url }}"><div class="pic">{% include img.html src=f.image alt=f.image_alt focus=f.tile_focus sizes="(max-width:860px) 92vw, 55vw" %}</div><h3>{{ f.title }}</h3><p>{{ f.summary }}</p></a>
+<div class="lead-list">{% for p in site.posts offset: 1 limit: 3 %}<a href="{{ p.url | relative_url }}"><div class="pic">{% include img.html src=p.image alt=p.image_alt focus=p.tile_focus sizes="160px" %}</div><div><p>{{ p.category }}</p><h3>{{ p.title }}</h3></div></a>{% endfor %}</div></div></section>
 <section class="intro"><figure>{% include img.html src=h.intro_image alt=h.intro_image_alt sizes="(max-width:860px) 100vw, 50vw" %}<figcaption>{% include credit.html src=h.intro_image %}</figcaption></figure>
 <div><h2>{{ h.intro_title }}</h2><p>{{ h.intro_text }}</p><a class="button" href="{{ '/work-with-us/' | relative_url }}">Work with us</a></div></section>
 <section class="wrap"><div class="sec-head"><h2>In the portfolio</h2><a href="{{ '/portfolio/' | relative_url }}">See the full portfolio</a></div>
