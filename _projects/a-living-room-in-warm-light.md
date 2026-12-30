@@ -4,6 +4,7 @@ type: Design project
 order: 0
 featured: true
 own_work: true
+paid_links: true
 tall: true
 summary: A deep charcoal sofa, soft sand tones and one colorful painting, all warmed by afternoon light.
 image: /images/living-room-hung-art.jpg

@@ -1,0 +1,24 @@
+---
+layout: default
+title: Privacy
+description: What happens to your information when you visit Curated Spaces by Abena, send an inquiry or click a link to a store.
+permalink: /privacy/
+---
+{%- assign set = site.data.settings -%}
+<header class="page-head"><h1>Privacy</h1><p>What happens to your information when you visit this site, in plain words.</p></header>
+<div class="prose privacy">
+<h2>When you visit</h2>
+<p>You don't need an account to read anything here. I don't use analytics, advertising trackers or cookies of my own, and I don't build a profile of you.</p>
+<p>A few other companies help the pages load: GitHub hosts the site, Google provides the lettering, and some photos come from Unsplash and from the stores that sell the pieces. Like any website, they can see basic technical details, such as your IP address and the type of browser you use. Their own privacy policies cover what they do with it.</p>
+<h2>When you write to me</h2>
+<p>The inquiry form opens your own email app with your answers filled in, and nothing reaches me until you press send. After that I have what you wrote: your name, your email address, your city and what you told me about your space.</p>
+<p>I use it to reply to you and to plan your project if we work together. I don't sell it or share it for advertising. If you'd like me to delete it, just ask.</p>
+<h2>When you click a link to a store</h2>
+<p>Links in Shop our finds, and some links in my posts, take you to other websites. Once you're there, that store's privacy policy applies.</p>
+{% if site.data.shop.earning %}<p>Some of these are paid links. If you buy through one, I may earn a commission, at no extra cost to you. To make that work, the store and the company that runs the link may use cookies to record that you came from this site. I see totals, such as clicks and sales. I don't see your name, your address or how you paid.</p>
+{% endif %}<h2>Children</h2>
+<p>This site is written for adults. I don't knowingly collect information from children under 13.</p>
+<h2>Questions and changes</h2>
+<p>Write to me at <a href="mailto:{{ set.email }}">{{ set.email }}</a>. If something here changes, I'll update this page and the date below.</p>
+<p class="photo-note">Last updated December 30, 2026</p>
+</div>

@@ -1,1 +1,1 @@
-<p class="s-note">{% if site.data.shop.earning %}Some links on this page are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.{% else %}I don't make or sell these pieces, and I'm not affiliated with the stores. These are simply links I'm sharing.{% endif %}</p>
+{% unless site.data.shop.earning %}<p class="s-note">I don't make or sell these pieces, and I'm not affiliated with the stores. These are simply links I'm sharing.</p>{% endunless %}

@@ -124,3 +124,8 @@ html:has(.w-form){scroll-behavior:smooth}
 @media(max-width:700px){.p-grid,.c-tiles{grid-template-columns:1fr 1fr}.p-grid h3{font-size:1.12rem}.p-grid p{font-size:.95rem}}
 .p-pic.sq{aspect-ratio:1}.p-pic.low img{object-position:bottom}.s-room.hero{align-items:center}.s-room .button{margin-top:1.8em}.s-room .p-back{display:inline-block;margin-bottom:.8em}
 .c-tiles h3,.s-tiles h3{text-align:center}
+
+/* Paid link note under the menu, and the Privacy page */
+.paid-note{margin:0;padding:11px var(--gut);background:#E3E7D6;color:#353B20;font-size:.95rem;line-height:1.45;text-align:center;text-wrap:balance}
+.foot small a{margin-left:14px;display:inline-block;padding:4px 0}
+.page-head+.privacy{margin:0}.privacy h2:first-child{margin-top:.4em}
