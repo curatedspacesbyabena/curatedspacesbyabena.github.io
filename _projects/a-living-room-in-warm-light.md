@@ -19,7 +19,7 @@ gallery:
   - /images/living-room-window.jpg
   - /images/living-room-detail.jpg
 ---
-This is a living room I worked on, built around one idea: keep the room quiet, and let one piece speak.
+I designed this living room around one idea: keep the room quiet, and let one piece speak.
 
 ## The one bold detail
 
@@ -33,7 +33,7 @@ Wide corduroy, a chunky knit throw, a full row of pillows, woven pendant lights 
 
 Sheer curtains hang high and wide, so the window feels taller and the daylight comes in gently. The room is shown here with two different rugs: a cream one for calm, and a patterned one for a more layered look.
 
-## Shop the room
+## Shop this room
 
 - **Sofa:** [Luxe 108" Corduroy Sectional](https://www.wayfair.com/furniture/pdp/luxe-108-corduroy-sectional-hscl1030.html?piid=24516629){:target="_blank" rel="noopener"} by Home by Sean & Catherine Lowe, Wayfair
 - **Accent chairs:** [Vernon Barrel Accent Chair in light brown velvet](https://www.target.com/p/vernon-upholstered-barrel-accent-chair-light-brown-velvet-threshold-8482-designed-with-studio-mcgee/-/A-81828565){:target="_blank" rel="noopener"}, Threshold designed with Studio McGee, Target

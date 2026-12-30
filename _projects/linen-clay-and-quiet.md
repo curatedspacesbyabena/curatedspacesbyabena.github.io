@@ -4,7 +4,7 @@ type: Mood board
 order: 1
 featured: true
 own_work: false
-summary: A starter mood board for a restful bedroom or reading corner, built on texture instead of color.
+summary: A mood board for a restful bedroom or reading corner, built on texture instead of color.
 image: https://images.unsplash.com/photo-1631125915902-d8abe9225ff2
 image_alt: Three hand-shaped clay vases on a pale stone block
 palette:

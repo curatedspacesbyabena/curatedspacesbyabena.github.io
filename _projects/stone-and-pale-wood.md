@@ -4,7 +4,7 @@ type: Mood board
 order: 4
 featured: true
 own_work: false
-summary: A starter mood board for bathrooms and kitchens where the materials do the decorating.
+summary: A mood board for bathrooms and kitchens where the materials do the decorating.
 image: https://images.unsplash.com/photo-1763485956343-61b0163a3e7e
 image_alt: A shower lined in vertically veined travertine with matte black fittings
 palette:

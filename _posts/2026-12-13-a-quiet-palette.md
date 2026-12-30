@@ -4,7 +4,7 @@ category: Color palettes
 summary: Five soft, earthy colors that work together in almost any room, and how much of each to use.
 image: /images/quiet-palette-limewash-room.jpg
 image_alt: A living room with beige limewash walls, a cream sofa, a rough travertine table, a dark carved stool and framed African cloth
-image_note: Concept image made with AI
+image_note: Concept photo
 palette:
   - { name: Chalk, hex: "#FBF9F5" }
   - { name: Limewash, hex: "#E3DCD0" }

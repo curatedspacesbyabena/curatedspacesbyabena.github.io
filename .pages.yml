@@ -19,7 +19,7 @@ content:
         label: Category
         type: select
         required: true
-        options: { values: [Styling tips, Color palettes, On a budget, Design trends, Learning notes, My journey] }
+        options: { values: [Styling tips, Color palettes, On a budget, Design trends, Design notes, About the journal] }
       - { name: summary, label: Short summary (also shown in Google), type: text, required: true, options: { maxlength: 170 } }
       - { name: image, label: Main photo, type: image, required: true }
       - { name: image_alt, label: Describe the photo in a few words, type: string, required: true }

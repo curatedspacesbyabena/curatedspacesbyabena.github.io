@@ -4,7 +4,7 @@ category: On a budget
 summary: Small, thoughtful adjustments that cost little or nothing and change how a whole room feels.
 image: /images/finished-reading-corner.jpg
 image_alt: A reading corner with a patterned wood armchair, a glowing brass floor lamp and cream curtains from ceiling to floor
-image_note: Concept image made with AI
+image_note: Concept photo
 tall: true
 ---
 A finished room is rarely the one with the most in it. These five changes are about attention more than spending.
@@ -35,7 +35,7 @@ This is the same bedroom twice. The bed frame, the wooden nightstand and the car
 
 <div class="pair" style="width:min(1000px,100vw - 2*var(--gut));margin-left:50%;transform:translateX(-50%)">
 <figure><img src="{{ '/images/finished-bedroom-before.jpg' | relative_url }}" alt="Before: a bedroom with a plain white wall, plain white sheets, an empty nightstand with silver handles and an empty corner" loading="lazy" style="aspect-ratio:4/5;object-fit:cover"><figcaption>Before</figcaption></figure>
-<figure><img src="{{ '/images/finished-bedroom-after.jpg' | relative_url }}" alt="After: the same bedroom with an ochre wall, large framed art, a glowing lamp, a patterned pillow and a vase of white branches" loading="lazy" style="aspect-ratio:4/5;object-fit:cover"><figcaption>After. Concept images made with AI</figcaption></figure>
+<figure><img src="{{ '/images/finished-bedroom-after.jpg' | relative_url }}" alt="After: the same bedroom with an ochre wall, large framed art, a glowing lamp, a patterned pillow and a vase of white branches" loading="lazy" style="aspect-ratio:4/5;object-fit:cover"><figcaption>After. Concept photos</figcaption></figure>
 </div>
 
 The first room has everything it needs, but it doesn't feel finished. Here is what changed:
