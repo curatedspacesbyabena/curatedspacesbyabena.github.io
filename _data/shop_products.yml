@@ -615,3 +615,127 @@ products:
     note: "A design book by Shea McGee"
     image: "https://cdn.shopify.com/s/files/1/1496/0124/files/ArtOfHome-MDCR2787-CRM-OS-MOCK-MAIN-T.jpg?width=800"
     link: "https://www.mcgeeandco.com/products/art-of-home"
+  - id: nephi
+    name: "Nephi One Drawer Side Table"
+    store: "Target"
+    note: "Walnut veneer with a small ring pull"
+    image: "https://target.scene7.com/is/image/Target/GUEST_1b3d4d72-b9a3-4203-ad14-573569e1cd9e?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-94855617"
+  - id: shelburne
+    name: "Shelburne Nightstand"
+    store: "Target"
+    note: "Brown wood finish, one drawer and an open shelf"
+    image: "https://target.scene7.com/is/image/Target/GUEST_8058b3e1-40c3-453e-9287-a047168cd80b?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-94629889"
+  - id: greenball
+    name: "Round Ceramic Table Lamp in Green"
+    store: "Target"
+    note: "Soft green base with a linen shade"
+    image: "https://target.scene7.com/is/image/Target/GUEST_65698850-2915-4323-8dbe-d745ce5dc51a?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-88449716"
+  - id: triplebrass
+    name: "Triple Brass Floor Lamp"
+    store: "Target"
+    note: "Three pleated shades on slim brass stems"
+    image: "https://target.scene7.com/is/image/Target/GUEST_6c386f93-3598-4fac-8a36-3cdb24656d97?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-95065470"
+  - id: calisto
+    name: "Calisto Platform Bed"
+    store: "Target"
+    note: "Walnut finish with an open slatted headboard"
+    image: "https://target.scene7.com/is/image/Target/GUEST_016de9d3-f5bf-4c0e-a223-8148fa7360f9?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-76612213"
+  - id: dylan
+    name: "Dylan Boucle Bed"
+    store: "Target"
+    note: "White boucle with a rounded headboard"
+    image: "https://target.scene7.com/is/image/Target/GUEST_8038c47e-0c37-4788-aec2-b3a6f0b4abfa?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-1000515102"
+  - id: reeded
+    name: "Reeded Six Drawer Dresser"
+    store: "Target"
+    note: "Pale oak finish with black legs"
+    image: "https://target.scene7.com/is/image/Target/GUEST_d281f929-5e72-499c-b71c-b2f4f098b03d?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-1016119383"
+  - id: groove
+    name: "Groove Six Drawer Dresser"
+    store: "Target"
+    note: "Midcentury shape in black"
+    image: "https://target.scene7.com/is/image/Target/GUEST_34b1d315-f42f-4124-a73e-f11b6580ec6e?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-1016119418"
+  - id: linenpanel
+    name: "Natural Linen Curtain Panel"
+    store: "Target"
+    note: "Light filtering, in three lengths"
+    image: "https://target.scene7.com/is/image/Target/GUEST_a6da0d3c-cdcf-47ec-b8fc-832001bd3ac5?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-54102055"
+  - id: burlbench
+    name: "Burled Wood Bench"
+    store: "Target"
+    note: "Dark wood with a soft upholstered seat"
+    image: "https://target.scene7.com/is/image/Target/GUEST_80079f36-d67e-42c5-9030-4a763e03fa24?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-1011832754"
+  - id: catalina
+    name: "Catalina Round Ottoman"
+    store: "Target"
+    note: "Cream, with a fine woven texture"
+    image: "https://target.scene7.com/is/image/Target/GUEST_48cf511c-ade5-4a01-9161-ddd460216579?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-83814217"
+  - id: thatcher
+    name: "Thatcher Wood Stool"
+    store: "Target"
+    note: "Natural wood, a seat or a small table"
+    image: "https://target.scene7.com/is/image/Target/GUEST_e2906acc-28ea-4af8-b6fa-aaf6fb483ea6?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-81913817"
+  - id: grazia
+    name: "Grazia Curved Sofa in Camel"
+    store: "Target"
+    note: "Camel boucle, comes with five pillows"
+    image: "https://target.scene7.com/is/image/Target/GUEST_0b1cbda3-fa68-4972-bf3e-229c3b385806?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-1009250618"
+  - id: skyler
+    name: "Skyler Sofa in Caramel"
+    store: "Target"
+    note: "Caramel boucle with walnut colored legs"
+    image: "https://target.scene7.com/is/image/Target/GUEST_e8e73717-9aae-4ac0-acb5-21755803015e?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-1012684202"
+  - id: floralrug
+    name: "Floral Persian Rug"
+    store: "Target"
+    note: "Deep blue and green with touches of rose"
+    image: "https://target.scene7.com/is/image/Target/GUEST_053fbd37-1a4f-4c0b-9c4f-515388adb6a4?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-94649338"
+    fit: whole
+  - id: bobbin
+    name: "Round Bobbin End Table"
+    store: "World Market"
+    note: "Turned black base, a classic shape"
+    image: "https://www.worldmarket.com/dw/image/v2/BJWT_PRD/on/demandware.static/-/Sites-wm-master-catalog/default/dw37c0d37d/images/large/108908_black_v1.jpg?sw=768&sh=768&sm=fit&sfrm=tif&q=80"
+    link: "https://www.worldmarket.com/p/round-wood-bobbin-pedestal-end-table-108908.html"
+    fit: whole
+  - id: lansing
+    name: "Lansing Mango Wood Side Table"
+    store: "World Market"
+    note: "Sculptural, in a warm hazelnut finish"
+    image: "https://www.worldmarket.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwa54000f2/images/large/122634_XXX_v1.jpg"
+    link: "https://www.worldmarket.com/p/lansing-hazelnut-mango-wood-asymmetrical-side-table-634446.html"
+    fit: whole
+  - id: landscape
+    name: "Small Framed Landscape"
+    store: "Target"
+    note: "Gold frame, 16\" x 14\""
+    image: "https://target.scene7.com/is/image/Target/GUEST_9b2d8ad2-91a0-4ce2-8dec-9c5faeb803ee?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-94857468"
+    fit: whole
+  - id: hassell
+    name: "Hassell Wood Dining Chairs"
+    store: "Target"
+    note: "Set of two, natural finish"
+    image: "https://target.scene7.com/is/image/Target/GUEST_9ecdc71b-00bd-4a4d-b577-1469499290d3?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-77568917"
+  - id: oakdesk
+    name: "Two Drawer Oak Brown Desk"
+    store: "Target"
+    note: "Hearth & Hand with Magnolia"
+    image: "https://target.scene7.com/is/image/Target/GUEST_84b6ce03-ac45-415e-8723-6c7d4662afaa?wid=800&qlt=85"
+    link: "https://www.target.com/p/-/A-91127866"

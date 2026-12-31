@@ -6,14 +6,14 @@ bedroom:
     intro: "Soft ones, patterned ones and a few with real history. I like a rug big enough to show on both sides of the bed."
     groups:
       - name: ""
-        products: [belfast, valencia, keita, florence, combe, vienne, moroccanivory, moroccanblack, moroccantaupe]
+        products: [belfast, valencia, keita, pinebrook, floralrug, florence, combe, vienne, moroccanivory, moroccanblack, moroccantaupe]
   - name: "Nightstands"
     slug: nightstands
     title: "Nightstands"
     intro: "Drawers for the things you want near you, and a round table for when you want something lighter."
     groups:
       - name: ""
-        products: [wilkins, elmira, elegante, forma, terrane]
+        products: [wilkins, elmira, elegante, nephi, shelburne, forma, terrane]
   - name: "Bedding"
     slug: bedding
     title: "Bedding"
@@ -24,12 +24,12 @@ bedroom:
   - name: "Lamps"
     slug: lamps
     title: "Bedroom lamps"
-    intro: "Table lamps for the nightstand and floor lamps for the corner. These are lamps I've picked out while designing bedrooms."
+    intro: "Table lamps for the nightstand and floor lamps for the corner."
     groups:
       - name: "Table lamps"
-        products: [stafford, paper, georgie, bronwyn, walden, cienega, pebble, arie, oban, ceramic]
+        products: [stafford, paper, georgie, greenball, bronwyn, walden, cienega, pebble, arie, oban, ceramic]
       - name: "Floor lamps"
-        products: [vale, amber, keystone, modern]
+        products: [vale, amber, keystone, triplebrass, modern]
   - name: "Vases"
     slug: vases
     title: "Vases"
@@ -44,15 +44,15 @@ bedroom:
     square: true
     groups:
       - name: ""
-        products: [adelaide, rayna, anneli, mabel, parker, pierce, ayra]
+        products: [adelaide, rayna, anneli, calisto, dylan, mabel, parker, pierce, ayra]
   - name: "Dressers"
     slug: dressers
     title: "Dressers"
-    intro: "Walnut and pale oak, in a few widths."
+    intro: "Walnut, pale oak and black, in a few widths."
     square: true
     groups:
       - name: ""
-        products: [tate, winston, lola, raine]
+        products: [tate, winston, lola, reeded, groove, raine]
   - name: "Pillows and throws"
     slug: pillows-and-throws
     title: "Pillows and throws"
@@ -62,14 +62,14 @@ bedroom:
       - name: "Pillows"
         products: [mudcloth, cognac, burgundy, burntorange, tuscany, lucetta, greenvelvet, floral]
       - name: "Throws"
-        products: [stella, bubble, crossstitch]
+        products: [stella, bubble, chunky, crossstitch]
   - name: "Curtains"
     slug: curtains
     title: "Curtains"
     intro: "Hang them high and wide, and let them touch the floor."
     groups:
       - name: ""
-        products: [linensheer, java, rod]
+        products: [linensheer, java, linenpanel, velvetpanel, rod]
   - name: "Chairs and benches"
     slug: chairs-and-benches
     title: "Chairs and benches"
@@ -77,16 +77,16 @@ bedroom:
     square: true
     groups:
       - name: ""
-        products: [salon, keane, zebra, alice]
+        products: [salon, keane, zebra, burlbench, catalina, alice]
 living-room:
   - name: "Sofas"
     slug: sofas
     title: "Sofas"
-    intro: "The sectional is the one I have at home. The curved ones are from rooms I've been designing."
+    intro: "The sectional is the one I have at home. The others bring in curves, warm wood and soft texture."
     square: true
     groups:
       - name: ""
-        products: [curvedsofa, luxe, kendall]
+        products: [curvedsofa, luxe, kendall, grazia, skyler]
   - name: "Chairs and stools"
     slug: chairs-and-stools
     title: "Chairs and stools"
@@ -94,23 +94,23 @@ living-room:
     square: true
     groups:
       - name: ""
-        products: [vernon, salon, zebra, alice]
+        products: [vernon, salon, zebra, catalina, thatcher, alice]
   - name: "Rugs"
     slug: rugs
     title: "Living room rugs"
     intro: "Go big enough for the front legs of the sofa and chairs to sit on it."
     groups:
       - name: ""
-        products: [florence, combe, valencia, belfast, moroccanivory, moroccantaupe, vienne, keita, kashan2]
+        products: [florence, combe, valencia, floralrug, pinebrook, belfast, moroccanivory, moroccantaupe, vienne, keita, kashan2]
   - name: "Lamps"
     slug: lamps
     title: "Living room lamps"
     intro: "A floor lamp beside the sofa and a table lamp across the room make the evening feel warmer."
     groups:
       - name: "Floor lamps"
-        products: [vale, amber, keystone, modern]
+        products: [vale, amber, keystone, triplebrass, modern]
       - name: "Table lamps"
-        products: [georgie, walden, oban, arie, ceramic, paper]
+        products: [georgie, walden, oban, greenball, arie, ceramic, paper]
   - name: "Side tables"
     slug: side-tables
     title: "Side tables"
@@ -118,7 +118,7 @@ living-room:
     square: true
     groups:
       - name: ""
-        products: [winslow, pedestal, terrane]
+        products: [winslow, pedestal, terrane, bobbin, lansing]
   - name: "Pillows and throws"
     slug: pillows-and-throws
     title: "Pillows and throws"
@@ -135,7 +135,7 @@ living-room:
     intro: "Hang them high and wide, and let them touch the floor."
     groups:
       - name: ""
-        products: [java, linensheer, velvetpanel, rod]
+        products: [java, linensheer, velvetpanel, linenpanel, rod]
   - name: "Vases and accents"
     slug: vases-and-accents
     title: "Vases and accents"
@@ -157,23 +157,23 @@ living-room:
     square: true
     groups:
       - name: ""
-        products: [wooded, field, frame]
+        products: [wooded, field, landscape, frame]
 dining-room:
   - name: "Tables and chairs"
     slug: tables-and-chairs
     title: "Tables and chairs"
-    intro: "A round table and woven chairs for a room that feels relaxed."
+    intro: "A round table with woven or wooden chairs, for a room that feels relaxed."
     square: true
     groups:
       - name: ""
-        products: [astrid, ceylon]
+        products: [astrid, ceylon, hassell]
   - name: "Rugs"
     slug: rugs
     title: "Dining room rugs"
     intro: "Patterned rugs are kind to dining rooms. Leave enough rug for the chairs to stay on it when they're pulled out."
     groups:
       - name: ""
-        products: [combe, kashmar, kashan1, kashan2, belfast, pinebrook]
+        products: [combe, kashmar, kashan1, floralrug, kashan2, belfast, pinebrook]
   - name: "Bowls and candle holders"
     slug: bowls-and-candle-holders
     title: "Bowls and candle holders"
@@ -197,7 +197,7 @@ dining-room:
     intro: "Velvet for a moody dining room, linen for an airy one."
     groups:
       - name: ""
-        products: [velvetpanel, java, linensheer, rod]
+        products: [velvetpanel, java, linensheer, linenpanel, rod]
 office:
   - name: "Desks and lamps"
     slug: desks-and-lamps
@@ -205,16 +205,16 @@ office:
     intro: "Start with the desk, then give it good light."
     groups:
       - name: "Desks"
-        products: [lupine]
+        products: [lupine, oakdesk]
       - name: "Lamps"
-        products: [crosby, arie, walden, cienega, oban]
+        products: [crosby, arie, walden, greenball, cienega, oban]
   - name: "Rugs"
     slug: rugs
     title: "Office rugs"
     intro: "Deep blues and reds that make an office feel settled."
     groups:
       - name: ""
-        products: [kashan1, kashan2, kashmar, kashan3, pinebrook]
+        products: [kashan1, kashan2, kashmar, floralrug, kashan3, pinebrook]
   - name: "Art and frames"
     slug: art-and-frames
     title: "Art and frames"
@@ -222,7 +222,7 @@ office:
     square: true
     groups:
       - name: ""
-        products: [wooded, field, frame]
+        products: [wooded, field, landscape, frame]
   - name: "Vases"
     slug: vases
     title: "Vases"
@@ -238,4 +238,4 @@ office:
       - name: "Books"
         products: [arranging, artofhome]
       - name: "Plants"
-        products: [pothos, olive72, olive82, planter]
+        products: [pothos, olive72, eucalyptus, olive82, planter]
