@@ -6,7 +6,7 @@ layout: default
 {% capture back %}/shop-our-finds/{{ page.room }}/{% endcapture %}
 <header class="p-head"><a class="p-back" href="{{ back | relative_url }}">Back to {{ r.name | downcase }}</a><h1>{{ c.title }}</h1><p>{{ c.intro }}</p></header>
 {% for g in c.groups %}<section class="wrap p-group">{% if g.name != '' %}<h2>{{ g.name }}</h2>{% endif %}<ul class="p-grid">{% for id in g.products %}{% assign p = site.data.shop_products.products | where: 'id', id | first %}
-<li><a href="{{ p.link | escape }}" target="_blank" rel="{% if site.data.shop.earning %}sponsored {% endif %}noopener">{% include shop-photo.html p=p alt=p.name square=c.square %}<h3>{{ p.name }}</h3><p>{{ p.note }}</p><span class="go">View at {{ p.store }}</span></a></li>{% endfor %}
+<li><a href="{{ p.link | escape }}" target="_blank" rel="{% if site.data.shop.earning %}sponsored {% endif %}noopener">{% include shop-photo.html p=p alt=p.name square=c.square %}<h3>{{ p.name }}</h3><p>{{ p.note }}</p><span class="go">{% if p.sold_out %}Check {{ p.store }}{% else %}View at {{ p.store }}{% endif %}</span></a></li>{% endfor %}
 </ul></section>
 {% endfor %}<section class="wrap">{% include shop-note.html %}</section>
 <section class="wrap s-cats"><h2>More for the {{ r.name | downcase }}</h2>{% include shop-piece-tiles.html room=page.room skip=page.piece %}</section>

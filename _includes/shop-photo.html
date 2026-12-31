@@ -1,1 +1,1 @@
-<span class="p-pic{% if include.square %} sq{% endif %}{% if include.p.fit %} {{ include.p.fit }}{% endif %}"><img src="{{ include.p.image | escape }}" alt="{{ include.alt | escape }}" loading="lazy"></span>
+<span class="p-pic{% if include.square %} sq{% endif %}{% if include.p.fit %} {{ include.p.fit }}{% endif %}{% if include.p.sold_out and include.alt != '' %} out{% endif %}"><img src="{{ include.p.image | escape }}" alt="{{ include.alt | escape }}" loading="lazy">{% if include.p.sold_out and include.alt != '' %}<span class="p-out">Sold out</span>{% endif %}</span>
